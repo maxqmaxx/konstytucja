@@ -80,7 +80,7 @@
     head.append(heading);
     table.append(head);
     const body = document.createElement('tbody');
-    const rows = [['verdict', 'Ocena'], ['change', 'Co zmienia'], ['level', 'Droga wdrożenia'], ['poland', 'W Polsce dziś'], ['draft', 'Szkic autorski'], ['benefit', 'Możliwa korzyść'], ['risk', 'Ryzyko'], ['safeguards', 'Zabezpieczenia'], ['implementation', 'Wdrożenie']];
+    const rows = [['verdict', 'Ocena'], ['change', 'Co zmienia'], ['level', 'Droga wdrożenia'], ['poland', 'W Polsce dziś'], ['draft', 'Szkic AI'], ['benefit', 'Możliwa korzyść'], ['risk', 'Ryzyko'], ['safeguards', 'Zabezpieczenia'], ['implementation', 'Wdrożenie']];
     rows.forEach(([field, title]) => {
       const row = document.createElement('tr');
       const th = cell('th', title);
