@@ -120,4 +120,4 @@ Odczytane automatycznie z pełnych artykułów 131 konstytucji (z cytatem sprawd
 - Liczby pochodzą z eksperckiego kodowania Comparative Constitutions Project w wydaniach Constitute (jedna obowiązująca konstytucja na państwo). Brak oznaczenia nie dowodzi braku przepisu.
 - Częstość nie jest dowodem skuteczności: rozwiązanie może być popularne i nie działać albo rzadkie i dobre.
 - Siła normy i streszczenia nadał model językowy (Claude Opus 5.5) z zamkniętej listy; służą nawigacji, nie są oceną prawną.
-- Propozycje są autorskim materiałem do debaty, nie projektem ustawy.
+- Propozycje wygenerował model AI (Claude, Anthropic), nie autor narzędzia; to materiał do debaty, nie projekt ustawy.

@@ -2,7 +2,7 @@
 
 Opracowanie porównawcze, 2026-11-01. Wersja robocza do debaty publicznej.
 
-24 propozycje na podstawie atlasu 130 zapisów. Każdy szkic jest autorski: nie stanowi cytatu z obcej konstytucji ani gotowej, uzgodnionej ustawy konstytucyjnej.
+24 propozycje na podstawie atlasu 130 zapisów. **Propozycje i szkice przepisów wygenerował model AI (Claude, Anthropic), nie autor narzędzia.** Nie wyrażają poglądów autora. Szkic nie stanowi cytatu z obcej konstytucji ani gotowej, uzgodnionej ustawy konstytucyjnej.
 
 ## Najważniejsze ustalenia
 
@@ -14,7 +14,7 @@ Opracowanie porównawcze, 2026-11-01. Wersja robocza do debaty publicznej.
 
 ## Założenia i granice
 
-Przyjmuję demokratyczne, pluralistyczne państwo z ochroną praw, pokojową zmianą władzy i zdolnością obrony. Zachowuję jednolity charakter Polski; wariant relacji prezydenta z rządem pozostawiam do debaty. Oceny są redakcyjne, a korzyści są hipotezami mechanizmów, nie dowiedzionymi skutkami transplantacji prawa.
+Założenie: demokratyczne, pluralistyczne państwo z ochroną praw, pokojową zmianą władzy i zdolnością obrony. Polska pozostaje państwem jednolitym; wariant relacji prezydenta z rządem zostaje do debaty. Oceny wygenerował model AI, a korzyści są hipotezami mechanizmów, nie dowiedzionymi skutkami transplantacji prawa.
 
 Stan polskiego tekstu porównano z [metryką ELI](https://eli.gov.pl/eli/DU/1997/483/ogl) i [tekstem ujednoliconym](https://eli.gov.pl/api/acts/DU/1997/483/text/U/D19970483Lj.pdf), pobranymi 2026-11-01. Opracowanie PDF jest datowane 2015-01-07; aktualna metryka wskazuje zmiany z 2006 i 2009 r. Nie mylić daty aktualizacji metryki z nowelizacją. Kopia lokalna.
 
@@ -40,7 +40,7 @@ Ustrój i kontrola władzy · Do debaty · Nowa wyraźna gwarancja · Konstytucj
 
 Podstawa: art. 2, art. 10, art. 30, art. 32, art. 235.
 
-**Szkic autorski:** Zmiana Konstytucji nie może znosić godności i równości ludzi, wolnych i okresowych wyborów ani niezależnej sądowej ochrony praw. Ograniczenie to wiąże także zmianę przepisów o zmianie Konstytucji.
+**Szkic wygenerowany przez AI:** Zmiana Konstytucji nie może znosić godności i równości ludzi, wolnych i okresowych wyborów ani niezależnej sądowej ochrony praw. Ograniczenie to wiąże także zmianę przepisów o zmianie Konstytucji.
 
 **Możliwa korzyść:** Utrudnia wykorzystanie poprawnie przeprowadzonej poprawki do likwidacji demokracji i praw jej przeciwników.
 
@@ -48,7 +48,7 @@ Podstawa: art. 2, art. 10, art. 30, art. 32, art. 235.
 
 **Niezbędne zabezpieczenia:** Zamknąć katalog do podstawowych praw i pokojowej zmiany władzy. Nie utrwalać partii, modelu podatków, religii ani konkretnej struktury urzędów. Kontrola musi być niezależna i publicznie uzasadniana.
 
-**Wdrożenie i różnica wobec inspiracji:** To wybór ustrojowy wymagający szerokiej zgody, a nie techniczna korekta. Niemiecki katalog chroni także federalizm; dla Polski proponuję własny, węższy katalog.
+**Wdrożenie i różnica wobec inspiracji:** To wybór ustrojowy wymagający szerokiej zgody, a nie techniczna korekta. Niemiecki katalog chroni także federalizm; dla Polski propozycja zakłada własny, węższy katalog.
 
 **Źródła inspiracji:**
 
@@ -64,7 +64,7 @@ Prawa i usługi · Zachować · Już jest w Konstytucji RP · Konstytucja + wyko
 
 Podstawa: art. 8, art. 30, art. 31, art. 45, art. 77.
 
-**Szkic autorski:** Każde ograniczenie prawa wymaga wykazania legalnego celu, przydatności, konieczności oraz proporcji między korzyścią publiczną a ciężarem dla jednostki. Obowiązek uzasadnienia spoczywa na organie ograniczającym prawo.
+**Szkic wygenerowany przez AI:** Każde ograniczenie prawa wymaga wykazania legalnego celu, przydatności, konieczności oraz proporcji między korzyścią publiczną a ciężarem dla jednostki. Obowiązek uzasadnienia spoczywa na organie ograniczającym prawo.
 
 **Możliwa korzyść:** Zachowuje jeden z najważniejszych obecnych bezpieczników i ułatwia czytelne uzasadnianie ingerencji.
 
@@ -88,7 +88,7 @@ Prawa i usługi · Rekomendowane · Wzmocnienie obecnych zasad · Konstytucja + 
 
 Podstawa: art. 45, art. 77, art. 79.
 
-**Szkic autorski:** Każdy, komu grozi nieodwracalne naruszenie konstytucyjnego prawa przez władzę publiczną, może żądać pilnej ochrony sądu. Sąd może udzielić ochrony tymczasowej, gdy zwykły środek nie zapewnia jej na czas.
+**Szkic wygenerowany przez AI:** Każdy, komu grozi nieodwracalne naruszenie konstytucyjnego prawa przez władzę publiczną, może żądać pilnej ochrony sądu. Sąd może udzielić ochrony tymczasowej, gdy zwykły środek nie zapewnia jej na czas.
 
 **Możliwa korzyść:** Pozwala zatrzymać szkodę, zanim spóźniony korzystny wyrok stanie się bezużyteczny.
 
@@ -111,7 +111,7 @@ Ustrój i kontrola władzy · Rekomendowane · Wzmocnienie obecnych zasad · Kon
 
 Podstawa: art. 173, art. 178, art. 180, art. 187, art. 190, art. 194, art. 202, art. 208.
 
-**Szkic autorski:** Zmiana organizacji sądu lub organu kontroli nie może służyć przedterminowemu usunięciu jego prawidłowo powołanych członków. Konstytucja zapewnia jawny wybór, rozłożenie kadencji i terminowe obsadzanie wakatów oraz ogłaszanie orzeczeń.
+**Szkic wygenerowany przez AI:** Zmiana organizacji sądu lub organu kontroli nie może służyć przedterminowemu usunięciu jego prawidłowo powołanych członków. Konstytucja zapewnia jawny wybór, rozłożenie kadencji i terminowe obsadzanie wakatów oraz ogłaszanie orzeczeń.
 
 **Możliwa korzyść:** Utrudnia podporządkowanie całej kontroli państwa jednej większości w krótkim czasie.
 
@@ -130,11 +130,11 @@ Podstawa: art. 173, art. 178, art. 180, art. 187, art. 190, art. 194, art. 202, 
 
 Ustrój i kontrola władzy · Rekomendowane · Wzmocnienie obecnych zasad · Konstytucja + wykonanie ustawowe
 
-**W Polsce dziś:** Rozdział XI już ogranicza stany nadzwyczajne, chroni wskazane prawa i zakazuje zmiany Konstytucji w ich czasie. Stan wyjątkowy ma odrębne limity w art. 230; nie proponuję ich usuwać.
+**W Polsce dziś:** Rozdział XI już ogranicza stany nadzwyczajne, chroni wskazane prawa i zakazuje zmiany Konstytucji w ich czasie. Stan wyjątkowy ma odrębne limity w art. 230; propozycja nie zakłada ich usunięcia.
 
 Podstawa: art. 228, art. 229, art. 230, art. 231, art. 232, art. 233, art. 234.
 
-**Szkic autorski:** Legalność wprowadzenia i dalszego trwania stanu nadzwyczajnego podlega obowiązkowej, szybkiej kontroli niezależnego sądu. Każde przedłużenie wymaga odrębnego uzasadnienia, a środki wygasają wraz z ustaniem przesłanek.
+**Szkic wygenerowany przez AI:** Legalność wprowadzenia i dalszego trwania stanu nadzwyczajnego podlega obowiązkowej, szybkiej kontroli niezależnego sądu. Każde przedłużenie wymaga odrębnego uzasadnienia, a środki wygasają wraz z ustaniem przesłanek.
 
 **Możliwa korzyść:** Uzupełnia kontrolę polityczną o sprawdzenie, czy wyjątkowe środki nadal są potrzebne.
 
@@ -159,7 +159,7 @@ Ustrój i kontrola władzy · Rekomendowane · Wzmocnienie obecnych zasad · Kon
 
 Podstawa: art. 127, art. 235.
 
-**Szkic autorski:** Przy obliczaniu limitu sprawowania urzędu Prezydenta uwzględnia się także kadencje sprzed zmiany Konstytucji. Zmiana limitu nie może zwiększać uprawnień do ponownego wyboru osoby obecnie sprawującej urząd.
+**Szkic wygenerowany przez AI:** Przy obliczaniu limitu sprawowania urzędu Prezydenta uwzględnia się także kadencje sprzed zmiany Konstytucji. Zmiana limitu nie może zwiększać uprawnień do ponownego wyboru osoby obecnie sprawującej urząd.
 
 **Możliwa korzyść:** Ogranicza możliwość pisania ustroju pod aktualnego przywódcę i zachowuje przewidywalność sukcesji.
 
@@ -167,7 +167,7 @@ Podstawa: art. 127, art. 235.
 
 **Niezbędne zabezpieczenia:** Wprost zdefiniować kadencję przerwaną, czasowe zastępstwo i wejście w życie. Zachować prawo do sądowej kontroli kwalifikacji wyborczej.
 
-**Wdrożenie i różnica wobec inspiracji:** Meksyk pokazuje bardzo restrykcyjny limit, Rosja i Rwanda w wybranych wydaniach pokazują ryzyko wyjątków. Nie proponuję meksykańskiego zakazu każdej reelekcji.
+**Wdrożenie i różnica wobec inspiracji:** Meksyk pokazuje bardzo restrykcyjny limit, Rosja i Rwanda w wybranych wydaniach pokazują ryzyko wyjątków. Propozycja nie obejmuje meksykańskiego zakazu każdej reelekcji.
 
 **Źródła inspiracji:**
 
@@ -184,7 +184,7 @@ Ustrój i kontrola władzy · Zachować · Już jest w Konstytucji RP · Konstyt
 
 Podstawa: art. 154, art. 155, art. 158.
 
-**Szkic autorski:** Sejm może odwołać Radę Ministrów przez wybór nowego Prezesa Rady Ministrów większością ustawowej liczby posłów. Zmiana rządu następuje w procedurze zapewniającej ciągłość działania administracji.
+**Szkic wygenerowany przez AI:** Sejm może odwołać Radę Ministrów przez wybór nowego Prezesa Rady Ministrów większością ustawowej liczby posłów. Zmiana rządu następuje w procedurze zapewniającej ciągłość działania administracji.
 
 **Możliwa korzyść:** Utrudnia powstanie większości zdolnej tylko obalić rząd, ale niezdolnej powołać jego następcy.
 
@@ -207,7 +207,7 @@ Ustrój i kontrola władzy · Rekomendowane · Wzmocnienie obecnych zasad · Kon
 
 Podstawa: art. 3, art. 15, art. 16, art. 163, art. 165, art. 167, art. 171.
 
-**Szkic autorski:** Przekazanie lub zwiększenie obowiązkowych zadań samorządu wymaga jawnej oceny kosztów i zapewnienia odpowiednich dochodów. Samorząd może żądać sądowej kontroli naruszenia tej gwarancji w terminie umożliwiającym wykonanie zadania.
+**Szkic wygenerowany przez AI:** Przekazanie lub zwiększenie obowiązkowych zadań samorządu wymaga jawnej oceny kosztów i zapewnienia odpowiednich dochodów. Samorząd może żądać sądowej kontroli naruszenia tej gwarancji w terminie umożliwiającym wykonanie zadania.
 
 **Możliwa korzyść:** Zmniejsza ryzyko przekazywania lokalnym władzom obowiązków bez środków na ich wykonanie.
 
@@ -232,7 +232,7 @@ Zdolności i odporność państwa · Rekomendowane · Wzmocnienie obecnych zasad
 
 Podstawa: art. 61, art. 202, art. 216, art. 219, art. 220, art. 227.
 
-**Szkic autorski:** Informacja o finansach państwa obejmuje wszystkie podmioty i fundusze kontrolowane przez władze publiczne, z rozróżnieniem ich zobowiązań i ryzyk. Żadna forma organizacyjna nie może wyłączać publicznych wydatków i gwarancji spod kontroli parlamentarnej i niezależnego audytu.
+**Szkic wygenerowany przez AI:** Informacja o finansach państwa obejmuje wszystkie podmioty i fundusze kontrolowane przez władze publiczne, z rozróżnieniem ich zobowiązań i ryzyk. Żadna forma organizacyjna nie może wyłączać publicznych wydatków i gwarancji spod kontroli parlamentarnej i niezależnego audytu.
 
 **Możliwa korzyść:** Ułatwia ocenę rzeczywistego kosztu decyzji, zobowiązań przyszłych pokoleń i wydatków przenoszonych poza budżet.
 
@@ -257,7 +257,7 @@ Zdolności i odporność państwa · Rekomendowane · Wzmocnienie obecnych zasad
 
 Podstawa: art. 70, art. 73.
 
-**Szkic autorski:** Państwo tworzy warunki trwałego rozwoju badań, umiejętności i wdrażania wiedzy, z poszanowaniem wolności nauki. Wieloletnie programy podlegają jawnej ocenie efektów i niezależnej ocenie merytorycznej.
+**Szkic wygenerowany przez AI:** Państwo tworzy warunki trwałego rozwoju badań, umiejętności i wdrażania wiedzy, z poszanowaniem wolności nauki. Wieloletnie programy podlegają jawnej ocenie efektów i niezależnej ocenie merytorycznej.
 
 **Możliwa korzyść:** Może wspierać ciągłość inwestycji w ludzi i wiedzę ponad cyklem wyborczym.
 
@@ -282,7 +282,7 @@ Zdolności i odporność państwa · Do debaty · Nowa wyraźna gwarancja · Kon
 
 Podstawa: art. 5, art. 20, art. 21, art. 22, art. 64, art. 74, art. 216.
 
-**Szkic autorski:** Zasoby naturalne należące do państwa służą dobru wspólnemu i podlegają gospodarowaniu uwzględniającemu przyszłe pokolenia. Istotne koncesje i ich warunki są jawne, czasowe i poddane niezależnej kontroli.
+**Szkic wygenerowany przez AI:** Zasoby naturalne należące do państwa służą dobru wspólnemu i podlegają gospodarowaniu uwzględniającemu przyszłe pokolenia. Istotne koncesje i ich warunki są jawne, czasowe i poddane niezależnej kontroli.
 
 **Możliwa korzyść:** Może ograniczać nieprzejrzyste rozporządzanie zasobami i przenoszenie długoterminowych kosztów na społeczeństwo.
 
@@ -307,7 +307,7 @@ Zdolności i odporność państwa · Rekomendowane · Wzmocnienie obecnych zasad
 
 Podstawa: art. 61, art. 67, art. 68, art. 70, art. 74.
 
-**Szkic autorski:** Władze przedstawiają publiczną ocenę skutków swoich działań dla jakości życia, zdrowia, wiedzy, środowiska i trwałości finansów. Metody oraz dane tej oceny podlegają niezależnej weryfikacji.
+**Szkic wygenerowany przez AI:** Władze przedstawiają publiczną ocenę skutków swoich działań dla jakości życia, zdrowia, wiedzy, środowiska i trwałości finansów. Metody oraz dane tej oceny podlegają niezależnej weryfikacji.
 
 **Możliwa korzyść:** Pozwala oceniać rozwój także poza bieżącym PKB i porównać obietnice z mierzalnymi rezultatami.
 
@@ -315,7 +315,7 @@ Podstawa: art. 61, art. 67, art. 68, art. 70, art. 74.
 
 **Niezbędne zabezpieczenia:** Używać zestawu wskaźników, pokazywać rozkłady i niepewność, publikować metodę. Raport nie może ograniczać praw jednostki w imię zbiorowego szczęścia.
 
-**Wdrożenie i różnica wobec inspiracji:** Najpierw pilotaż ustawowy i niezależna statystyka. Nie rekomenduję rozbudowanego konstytucyjnego indeksu szczęścia ani obowiązku bycia szczęśliwym.
+**Wdrożenie i różnica wobec inspiracji:** Najpierw pilotaż ustawowy i niezależna statystyka. Nie jest rekomendowany rozbudowany konstytucyjny indeks szczęścia ani obowiązek bycia szczęśliwym.
 
 **Źródła inspiracji:**
 
@@ -331,7 +331,7 @@ Prawa i usługi · Rekomendowane · Wzmocnienie obecnych zasad · Konstytucja + 
 
 Podstawa: art. 47, art. 49, art. 51, art. 77.
 
-**Szkic autorski:** Każdy ma prawo poznać istotne podstawy decyzji władzy publicznej dotyczącej jego praw, także gdy wykorzystano system automatyczny. Zapewnia się możliwość sprostowania danych oraz skutecznego zakwestionowania decyzji przed człowiekiem i sądem.
+**Szkic wygenerowany przez AI:** Każdy ma prawo poznać istotne podstawy decyzji władzy publicznej dotyczącej jego praw, także gdy wykorzystano system automatyczny. Zapewnia się możliwość sprostowania danych oraz skutecznego zakwestionowania decyzji przed człowiekiem i sądem.
 
 **Możliwa korzyść:** Ułatwia wykrycie błędnych danych i zakwestionowanie odmowy świadczenia, uprawnienia lub dostępu do usługi.
 
@@ -339,7 +339,7 @@ Podstawa: art. 47, art. 49, art. 51, art. 77.
 
 **Niezbędne zabezpieczenia:** Wyjaśnienie ma dotyczyć podstaw decyzji i wpływu danych; chronić dane innych osób oraz kontrolowaną tajemnicę. Odwołanie musi pozwalać zmienić rozstrzygnięcie, a nie tylko potwierdzić wynik systemu.
 
-**Wdrożenie i różnica wobec inspiracji:** Sformułowanie dotyczące automatyzacji jest adaptacją autorską; nie jest treścią brazylijskiego habeas data. Przed legislacją uzgodnić je z RODO, regulacjami AI i istniejącymi procedurami.
+**Wdrożenie i różnica wobec inspiracji:** Sformułowanie dotyczące automatyzacji jest adaptacją przygotowaną przez AI; nie jest treścią brazylijskiego habeas data. Przed legislacją uzgodnić je z RODO, regulacjami AI i istniejącymi procedurami.
 
 **Źródła inspiracji:**
 
@@ -355,7 +355,7 @@ Prawa i usługi · Do debaty · Wzmocnienie obecnych zasad · Konstytucja + wyko
 
 Podstawa: art. 31, art. 47, art. 51, art. 61, art. 76.
 
-**Szkic autorski:** Ustawa zapewnia dostęp do informacji pozostających u podmiotu prywatnego, gdy są one niezbędne do ochrony konkretnego prawa i nie można uzyskać ich łagodniejszym środkiem. Odmowa podlega kontroli niezależnego sądu.
+**Szkic wygenerowany przez AI:** Ustawa zapewnia dostęp do informacji pozostających u podmiotu prywatnego, gdy są one niezbędne do ochrony konkretnego prawa i nie można uzyskać ich łagodniejszym środkiem. Odmowa podlega kontroli niezależnego sądu.
 
 **Możliwa korzyść:** Zmniejsza asymetrię informacji np. wobec operatora infrastruktury lub przedsiębiorcy, którego dane są kluczowe dla wykazania naruszenia.
 
@@ -378,7 +378,7 @@ Zdolności i odporność państwa · Rekomendowane · Wzmocnienie obecnych zasad
 
 Podstawa: art. 5, art. 74, art. 81, art. 86.
 
-**Szkic autorski:** Państwo zapobiega poważnym, nieodwracalnym szkodom środowiska oraz uzasadnia wpływ istotnych decyzji na przyszłe pokolenia. Ustawa zapewnia skuteczną kontrolę sądową i reprezentację interesu środowiska.
+**Szkic wygenerowany przez AI:** Państwo zapobiega poważnym, nieodwracalnym szkodom środowiska oraz uzasadnia wpływ istotnych decyzji na przyszłe pokolenia. Ustawa zapewnia skuteczną kontrolę sądową i reprezentację interesu środowiska.
 
 **Możliwa korzyść:** Przenosi uwagę z nowego hasła na możliwość zakwestionowania decyzji i naprawienia szkody.
 
@@ -386,7 +386,7 @@ Podstawa: art. 5, art. 74, art. 81, art. 86.
 
 **Niezbędne zabezpieczenia:** Określić próg istotności, podstawy naukowe, proporcjonalność i odpowiedzialność sprawcy. Uzgodnić zakres art. 81 i finansowanie ochrony.
 
-**Wdrożenie i różnica wobec inspiracji:** Prawa natury z Ekwadoru są wariantem dalej idącym. Rekomenduję najpierw ochronę proceduralną i możliwość dochodzenia naprawy, bez kopiowania bhutańskiego progu 60% lasów.
+**Wdrożenie i różnica wobec inspiracji:** Prawa natury z Ekwadoru są wariantem dalej idącym. Rekomendacja: najpierw ochrona proceduralna i możliwość dochodzenia naprawy, bez kopiowania bhutańskiego progu 60% lasów.
 
 **Źródła inspiracji:**
 
@@ -403,7 +403,7 @@ Prawa i usługi · Do debaty · Nowa wyraźna gwarancja · Konstytucja + wykonan
 
 Podstawa: art. 31, art. 64, art. 68, art. 74, art. 81.
 
-**Szkic autorski:** Każdemu zapewnia się dostęp do bezpiecznej wody i podstawowej sanitacji w zakresie koniecznym dla godnego życia. Władze ustalają warunki stopniowej realizacji oraz ochrony osób, które nie mogą ponieść podstawowych kosztów.
+**Szkic wygenerowany przez AI:** Każdemu zapewnia się dostęp do bezpiecznej wody i podstawowej sanitacji w zakresie koniecznym dla godnego życia. Władze ustalają warunki stopniowej realizacji oraz ochrony osób, które nie mogą ponieść podstawowych kosztów.
 
 **Możliwa korzyść:** Ustanawia czytelny cel ochrony na czas ubóstwa, suszy i awarii infrastruktury.
 
@@ -411,7 +411,7 @@ Podstawa: art. 31, art. 64, art. 68, art. 74, art. 81.
 
 **Niezbędne zabezpieczenia:** Rozróżnić podstawowe minimum i pozostałe zużycie; określić finansowanie, standard jakości i tryb awaryjny. Nie tworzyć automatycznego monopolu właścicielskiego.
 
-**Wdrożenie i różnica wobec inspiracji:** Z Urugwaju przejmuję cel ochrony dostępu. Zastrzeżenie usług dla podmiotów państwowych jest osobną decyzją, której tu nie rekomenduję.
+**Wdrożenie i różnica wobec inspiracji:** Z Urugwaju przejęty jest cel ochrony dostępu. Zastrzeżenie usług dla podmiotów państwowych jest osobną decyzją, której tu nie rekomendujemy.
 
 **Źródła inspiracji:**
 
@@ -426,7 +426,7 @@ Prawa i usługi · Do debaty · Wzmocnienie obecnych zasad · Konstytucja + wyko
 
 Podstawa: art. 67, art. 68, art. 75, art. 77, art. 81.
 
-**Szkic autorski:** Władze podejmują rozsądne i mierzalne działania służące realizacji praw społecznych w granicach dostępnych zasobów. Poważne ograniczenie ochrony wymaga publicznego uzasadnienia i możliwości kontroli sądowej.
+**Szkic wygenerowany przez AI:** Władze podejmują rozsądne i mierzalne działania służące realizacji praw społecznych w granicach dostępnych zasobów. Poważne ograniczenie ochrony wymaga publicznego uzasadnienia i możliwości kontroli sądowej.
 
 **Możliwa korzyść:** Pozwala pytać o plan, priorytety i skutki bez obiecywania każdemu natychmiastowego mieszkania na koszt państwa.
 
@@ -434,7 +434,7 @@ Podstawa: art. 67, art. 68, art. 75, art. 77, art. 81.
 
 **Niezbędne zabezpieczenia:** Określić standard kontroli, obowiązek pokazania zasobów i ochronę przed arbitralnością. Wymagać planu naprawy, pozostawiając władzom wybór zgodnych z prawami środków.
 
-**Wdrożenie i różnica wobec inspiracji:** RPA jest inspiracją testu rozsądnych działań. Nigeria pokazuje przeciwny biegun ograniczenia sądowego dochodzenia celów; nie rekomenduję wyłączenia całej ochrony socjalnej.
+**Wdrożenie i różnica wobec inspiracji:** RPA jest inspiracją testu rozsądnych działań. Nigeria pokazuje przeciwny biegun ograniczenia sądowego dochodzenia celów; wyłączenie całej ochrony socjalnej nie jest rekomendowane.
 
 **Źródła inspiracji:**
 
@@ -450,7 +450,7 @@ Prawa i usługi · Do debaty · Wzmocnienie obecnych zasad · Najpierw ustawa i 
 
 Podstawa: art. 30, art. 32, art. 47, art. 69, art. 70.
 
-**Szkic autorski:** Ochrona równości obejmuje różnorodność funkcjonowania poznawczego i komunikowania się. Władze zapewniają racjonalne dostosowania i wspierają autonomię z poszanowaniem indywidualnych potrzeb.
+**Szkic wygenerowany przez AI:** Ochrona równości obejmuje różnorodność funkcjonowania poznawczego i komunikowania się. Władze zapewniają racjonalne dostosowania i wspierają autonomię z poszanowaniem indywidualnych potrzeb.
 
 **Możliwa korzyść:** Może poprawić projektowanie edukacji, usług i postępowań bez sprowadzania osoby do diagnozy.
 
@@ -473,7 +473,7 @@ Udział obywateli · Do debaty · Nowa wyraźna gwarancja · Konstytucja + wykon
 
 Podstawa: art. 4, art. 118, art. 235.
 
-**Szkic autorski:** Określona w Konstytucji grupa obywateli może przedłożyć projekt jej zmiany. Projekt podlega publicznej kontroli dopuszczalności, debacie i temu samemu podwyższonemu trybowi uchwalenia co inne projekty.
+**Szkic wygenerowany przez AI:** Określona w Konstytucji grupa obywateli może przedłożyć projekt jej zmiany. Projekt podlega publicznej kontroli dopuszczalności, debacie i temu samemu podwyższonemu trybowi uchwalenia co inne projekty.
 
 **Możliwa korzyść:** Otwiera agendę konstytucyjną na inicjatywy spoza parlamentu i urzędu prezydenta.
 
@@ -496,7 +496,7 @@ Udział obywateli · Do debaty · Nowa wyraźna gwarancja · Konstytucja + wykon
 
 Podstawa: art. 4, art. 125, art. 235.
 
-**Szkic autorski:** Obywatele mogą w określonym terminie zażądać referendum nad wskazaną ustawą. Warunki dopuszczalności i skutki wyniku określa Konstytucja, z zachowaniem sądowej ochrony praw i ciągłości podstawowych zadań państwa.
+**Szkic wygenerowany przez AI:** Obywatele mogą w określonym terminie zażądać referendum nad wskazaną ustawą. Warunki dopuszczalności i skutki wyniku określa Konstytucja, z zachowaniem sądowej ochrony praw i ciągłości podstawowych zadań państwa.
 
 **Możliwa korzyść:** Daje narzędzie reakcji między wyborami i może wymuszać lepsze uzasadnianie kontrowersyjnych ustaw.
 
@@ -504,7 +504,7 @@ Podstawa: art. 4, art. 125, art. 235.
 
 **Niezbędne zabezpieczenia:** Ustalić wyłączenia, termin, finansowanie kampanii, neutralną informację i kontrolę pytania. Nie dopuszczać prostego głosowania odbierającego mniejszościom podstawowe prawa.
 
-**Wdrożenie i różnica wobec inspiracji:** Wariant islandzki jest projektem. Szwajcarski mechanizm wymaga dopasowania do polskiej skali i ustroju; nie rekomenduję przeniesienia progów ani automatycznego zawieszania każdej ustawy.
+**Wdrożenie i różnica wobec inspiracji:** Wariant islandzki jest projektem. Szwajcarski mechanizm wymaga dopasowania do polskiej skali i ustroju; przeniesienie progów ani automatyczne zawieszanie każdej ustawy nie są rekomendowane.
 
 **Źródła inspiracji:**
 
@@ -520,7 +520,7 @@ Udział obywateli · Rekomendowane · Wzmocnienie obecnych zasad · Najpierw ust
 
 Podstawa: art. 4, art. 61, art. 63, art. 167, art. 219.
 
-**Szkic autorski:** Przed przyjęciem istotnych planów finansowych władze udostępniają zrozumiałą informację i umożliwiają udział zainteresowanych. Po konsultacji publikują odpowiedź wyjaśniającą przyjęcie lub odrzucenie najważniejszych uwag.
+**Szkic wygenerowany przez AI:** Przed przyjęciem istotnych planów finansowych władze udostępniają zrozumiałą informację i umożliwiają udział zainteresowanych. Po konsultacji publikują odpowiedź wyjaśniającą przyjęcie lub odrzucenie najważniejszych uwag.
 
 **Możliwa korzyść:** Zwiększa szansę wykrycia kosztów i potrzeb pomijanych przy podejmowaniu decyzji.
 
@@ -528,7 +528,7 @@ Podstawa: art. 4, art. 61, art. 63, art. 167, art. 219.
 
 **Niezbędne zabezpieczenia:** Zapewnić dostępność, realistyczny czas i odpowiedź na argumenty. Rozróżnić konsultację, budżet obywatelski i decyzję parlamentu; kontrolować wyjątki niejawności.
 
-**Wdrożenie i różnica wobec inspiracji:** Rekomenduję najpierw ustawowy standard konsultacji. Konstytucja może chronić ogólną zasadę jawności, bez przenoszenia całego budżetu do głosowań internetowych.
+**Wdrożenie i różnica wobec inspiracji:** Rekomendacja: najpierw ustawowy standard konsultacji. Konstytucja może chronić ogólną zasadę jawności, bez przenoszenia całego budżetu do głosowań internetowych.
 
 **Źródła inspiracji:**
 
@@ -543,7 +543,7 @@ Zdolności i odporność państwa · Rekomendowane · Wzmocnienie obecnych zasad
 
 Podstawa: art. 5, art. 26, art. 126, art. 146, art. 228, art. 234.
 
-**Szkic autorski:** Władze zapewniają ciągłość prawnej tożsamości państwa, ochronę rejestrów i możliwość wykonywania podstawowych usług w razie utraty infrastruktury. Środki awaryjne zachowują rozliczalność i kontrolę sądową.
+**Szkic wygenerowany przez AI:** Władze zapewniają ciągłość prawnej tożsamości państwa, ochronę rejestrów i możliwość wykonywania podstawowych usług w razie utraty infrastruktury. Środki awaryjne zachowują rozliczalność i kontrolę sądową.
 
 **Możliwa korzyść:** Kieruje uwagę na odporność usług, dokumentów i praw obywateli podczas cyberataku, katastrofy lub wojny.
 
@@ -566,7 +566,7 @@ Udział obywateli · Rekomendowane · Wzmocnienie obecnych zasad · Najpierw ust
 
 Podstawa: art. 32, art. 60, art. 103, art. 107, art. 153.
 
-**Szkic autorski:** Obsadzanie zawodowych stanowisk publicznych opiera się na jawnych kryteriach kompetencji i bezstronnej procedurze. Osoba decydująca o naborze ujawnia konflikt interesów i nie rozstrzyga o zatrudnieniu osoby bliskiej.
+**Szkic wygenerowany przez AI:** Obsadzanie zawodowych stanowisk publicznych opiera się na jawnych kryteriach kompetencji i bezstronnej procedurze. Osoba decydująca o naborze ujawnia konflikt interesów i nie rozstrzyga o zatrudnieniu osoby bliskiej.
 
 **Możliwa korzyść:** Wzmacnia profesjonalizm i zaufanie do awansu opartego na kwalifikacjach.
 
@@ -574,7 +574,7 @@ Podstawa: art. 32, art. 60, art. 103, art. 107, art. 153.
 
 **Niezbędne zabezpieczenia:** Rozróżnić zawodową administrację i stanowiska pochodzące z wyboru. Stosować wyłączenie decydenta, kontrolę konkursu i odwołanie, zamiast dziedzicznej dyskwalifikacji.
 
-**Wdrożenie i różnica wobec inspiracji:** Filipiny są inspiracją problemu, nie gotowym polskim przepisem. Rekomenduję wykonanie ustawowe, z odrębnym uregulowaniem stanowisk politycznych i zarządzania podmiotami publicznymi.
+**Wdrożenie i różnica wobec inspiracji:** Filipiny są inspiracją problemu, nie gotowym polskim przepisem. Rekomendacja: wykonanie ustawowe, z odrębnym uregulowaniem stanowisk politycznych i zarządzania podmiotami publicznymi.
 
 **Źródła inspiracji:**
 
@@ -589,7 +589,7 @@ Ustrój i kontrola władzy · Do debaty · Wzmocnienie obecnych zasad · Konstyt
 
 Podstawa: art. 10, art. 126, art. 133, art. 144, art. 146, art. 189.
 
-**Szkic autorski:** W wariancie parlamentarnym Rada Ministrów prowadzi politykę państwa, a Prezydent wykonuje wyraźnie wskazane funkcje reprezentacyjne i gwarancyjne. Spór o kompetencję rozstrzyga niezależny organ w trybie zapewniającym ciągłość niezbędnych działań.
+**Szkic wygenerowany przez AI:** W wariancie parlamentarnym Rada Ministrów prowadzi politykę państwa, a Prezydent wykonuje wyraźnie wskazane funkcje reprezentacyjne i gwarancyjne. Spór o kompetencję rozstrzyga niezależny organ w trybie zapewniającym ciągłość niezbędnych działań.
 
 **Możliwa korzyść:** Może zmniejszyć koszt sprzecznych poleceń i sporów o reprezentowanie państwa.
 
@@ -597,14 +597,14 @@ Podstawa: art. 10, art. 126, art. 133, art. 144, art. 146, art. 189.
 
 **Niezbędne zabezpieczenia:** Wybrać spójny model wraz ze sposobem wyboru, wetem, kontrasygnatą i odpowiedzialnością. Nie łączyć dominującego prezydenta, słabego parlamentu i fasadowej kontroli.
 
-**Wdrożenie i różnica wobec inspiracji:** To wariant do debaty, nie teza, że obecna Konstytucja nie dzieli kompetencji. Ekwador i San Marino pokazują inne konstrukcje; nie kopiuję wzajemnego skracania kadencji ani dwóch głów państwa.
+**Wdrożenie i różnica wobec inspiracji:** To wariant do debaty, nie teza, że obecna Konstytucja nie dzieli kompetencji. Ekwador i San Marino pokazują inne konstrukcje; propozycja nie kopiuje wzajemnego skracania kadencji ani dwóch głów państwa.
 
 **Źródła inspiracji:**
 
 - A063: Ekwador, art. 148; Ecuador 2008 (rev. 2021); wydanie z archiwum. [Tekst źródłowy](https://www.constituteproject.org/constitution/Ecuador_2021?lang=en#s1147) · Kopia tekstu.
 - A119: San Marino, art. 1 i 3; Capitaines régents de Saint-Marin, 2005, Digithèque MJP; wydanie z archiwum. [Tekst źródłowy](https://mjp.univ-perp.fr/constit/sm2005cr.htm) · Kopia tekstu.
 
-## Osiem wzorców, których nie rekomenduję
+## Osiem wzorców, które nie są rekomendowane
 
 ### N01. Ustawy wyłączające podstawowe prawa decyzją większości
 
@@ -707,4 +707,4 @@ Ocena jakościowa. Prawdopodobieństwo dotyczy możliwości uruchomienia mechani
 
 ## Metoda
 
-Selekcja redakcyjna z istniejącego atlasu. Dla każdej propozycji zapisano identyfikatory inspiracji, dokładne wydania, polskie przepisy porównawcze, własny szkic, mechanizm korzyści, ryzyko i zabezpieczenia. Budowa sprawdza sumy tekstów inspiracji oraz obecność wszystkich polskich artykułów. Nie jest to automatyczna analiza całego archiwum ani pełny projekt aktu prawnego. Kategorie i rekomendacje nie są rankingiem państw lub partii.
+Selekcję z istniejącego atlasu, oceny i szkice przygotował model AI (Claude, Anthropic); autor narzędzia ich nie redagował ani nie zatwierdzał. Dla każdej propozycji zapisano identyfikatory inspiracji, dokładne wydania, polskie przepisy porównawcze, szkic AI, mechanizm korzyści, ryzyko i zabezpieczenia. Budowa sprawdza sumy tekstów inspiracji oraz obecność wszystkich polskich artykułów. Nie jest to automatyczna analiza całego archiwum ani pełny projekt aktu prawnego. Kategorie i rekomendacje nie są rankingiem państw lub partii.

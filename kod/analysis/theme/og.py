@@ -56,7 +56,7 @@ CARDS = {
     "wladza": ("Kto rządzi, kto blokuje", "Podział władzy w 188 konstytucjach", "Indeks Shapleya-Shubika · weto · przejęcie instytucji"),
     "symulator": ("Symulator reform", "Co zmieni jedna reguła?", "Weto, Senat, wybór TK i KRS: jak przesuwa się siła w Polsce"),
     "panstwa": ("Państwa", "222 państwa i terytoria", "Wydania konstytucji, wersje językowe, źródła"),
-    "polska": ("Dla Polski", "24 propozycje zmian", "Korzyści, ryzyka, zabezpieczenia i inspiracje z innych państw"),
+    "polska": ("Dla Polski", "24 propozycje zmian wygenerowane przez AI", "Nie autora narzędzia · korzyści, ryzyka, zabezpieczenia i inspiracje"),
     "atlas": ("Atlas", "130 nietypowych zapisów", "Oryginalne, ważne i niebezpieczne rozwiązania z całego świata"),
     "teczka": ("Teczka robocza", "Zbieraj przepisy i propozycje", "Notatki i eksport z przypisami, tylko w Twojej przeglądarce"),
 }

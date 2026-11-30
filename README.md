@@ -9,7 +9,7 @@ Repozytorium dla osób, które chcą rozmawiać o przyszłej polskiej konstytucj
 - **konstruktor** do złożenia własnego zestawu rozwiązań i **statystyki** długości konstytucji i popularności rozwiązań;
 - **podział władzy**: kto ile ma siły w 11 kluczowych decyzjach (indeks Shapleya-Shubika), kto ma weto i jaka mniejszość w parlamencie wystarczy do blokady, w każdej z 188 konstytucji;
 - **przykłady analiz** prowadzące od pytania do wniosków i pytań do dyskusji;
-- **24 autorskie propozycje dla Polski** z ryzykami i zabezpieczeniami;
+- **24 propozycje dla Polski wygenerowane przez AI** (model językowy, nie autor narzędzia) z ryzykami i zabezpieczeniami;
 - **kod**, którym każdy może odtworzyć i rozwinąć całość.
 
 > To materiał do debaty, nie projekt ustawy ani opinia prawna. Liczby mówią, co zapisano w konstytucjach, a nie czy to działa.
@@ -30,7 +30,7 @@ Repozytorium dla osób, które chcą rozmawiać o przyszłej polskiej konstytucj
 | [**Statystyki**](https://maxqmaxx.github.io/konstytucja/statystyki/index.html) | Jak długie są konstytucje (Konstytucja RP: 22 461 słów, typowa około 18 tys.), długość a rok uchwalenia, rozkład popularności 331 rozwiązań, 25 najpopularniejszych, co zyskuje w konstytucjach od 2000 r. i czym UE różni się od świata. |
 | [**Mapa świata**](https://maxqmaxx.github.io/konstytucja/mapa/index.html) | Wybierasz temat i widzisz, które państwa go mają, albo przełączasz mapę na rok uchwalenia konstytucji. Kliknięcie państwa pokazuje szczegóły i prowadzi do jego strony. |
 | [**Porównaj konstytucje**](https://maxqmaxx.github.io/konstytucja/panstwa/porownaj.html) | Dwie lub trzy konstytucje obok siebie, temat po temacie, np. Polska, Niemcy i Estonia. Opcja „tylko różnice” zostawia tematy, w których się różnią. |
-| [**Propozycje dla Polski**](https://maxqmaxx.github.io/konstytucja/polska/index.html) | 24 autorskie propozycje: uzasadnienie, ryzyko nadużycia, zabezpieczenia, droga zmiany (art. 235) i przykłady z innych państw. Filtry według obszaru, oceny (rekomendowane albo do debaty), rodzaju zmiany i drogi wdrożenia. Możesz porównać do 3 propozycji obok siebie i wydrukować zestaw. Na górze strony jest „Polska na tle świata”: czego brakuje, a co mamy rzadkiego. |
+| [**Propozycje dla Polski**](https://maxqmaxx.github.io/konstytucja/polska/index.html) | 24 propozycje wygenerowane przez AI (nie przez autora narzędzia): uzasadnienie, ryzyko nadużycia, zabezpieczenia, droga zmiany (art. 235) i przykłady z innych państw. Filtry według obszaru, oceny (rekomendowane albo do debaty), rodzaju zmiany i drogi wdrożenia. Możesz porównać do 3 propozycji obok siebie i wydrukować zestaw. Na górze strony jest „Polska na tle świata”: czego brakuje, a co mamy rzadkiego. |
 | [**Atlas**](https://maxqmaxx.github.io/konstytucja/ATLAS.html) | 130 nietypowych zapisów z całego świata, np. przyroda jako podmiot praw, lasy na 60% terytorium czy dwóch współksiążąt. Filtry według kategorii (najciekawsze, najoryginalniejsze, największe ryzyka ustrojowe, koncentracja władzy…), państwa i okresu. |
 | [**Państwa**](https://maxqmaxx.github.io/konstytucja/panstwa/index.html) | Strona każdego z 222 państw i terytoriów: obowiązujące wydanie, wszystkie wersje i języki ze źródłami, zapisy z atlasu i propozycje, które z niego czerpią. |
 | [**Teczka robocza**](https://maxqmaxx.github.io/konstytucja/teczka/index.html) | Przyciskiem „+ Do teczki” zbierasz przepisy, warianty i propozycje z dowolnej strony i dopisujesz własne notatki. Teczkę pobierasz jako dokument dla Worda (.doc) lub Markdown albo drukujesz do PDF. Przypisy ze źródłami kopiujesz jednym kliknięciem. Teczka zostaje w Twojej przeglądarce i nic nie jest wysyłane. |
@@ -91,6 +91,6 @@ Zgłaszaj błędy w danych, proponuj nowe przykłady i lepsze sformułowania, do
 - Kodowanie tematów: Comparative Constitutions Project (Elkins, Ginsburg, Melton), za pośrednictwem [Constitute](https://www.constituteproject.org/). Teksty konstytucji innych państw nie są tu publikowane; linkujemy do źródeł ([dlaczego](docs/czego-nie-ma.md)).
 - Tekst Konstytucji RP nie jest przedmiotem prawa autorskiego (art. 4 pkt 1 ustawy o prawie autorskim i prawach pokrewnych).
 
-Jak cytować: [CITATION.cff](CITATION.cff). Stan danych: 2026-11-07.
+Jak cytować: [CITATION.cff](CITATION.cff). Stan danych: 2026-11-30.
 
 *English summary: [README.en.md](README.en.md).*

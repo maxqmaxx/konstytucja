@@ -164,7 +164,7 @@ Odczytane automatycznie z pełnych artykułów 179 konstytucji (z cytatem sprawd
 
 ### P05: Stan nadzwyczajny z automatycznym przeglądem
 
-**Dziś w Polsce:** Rozdział XI już ogranicza stany nadzwyczajne, chroni wskazane prawa i zakazuje zmiany Konstytucji w ich czasie. Stan wyjątkowy ma odrębne limity w art. 230; nie proponuję ich usuwać.
+**Dziś w Polsce:** Rozdział XI już ogranicza stany nadzwyczajne, chroni wskazane prawa i zakazuje zmiany Konstytucji w ich czasie. Stan wyjątkowy ma odrębne limity w art. 230; propozycja nie zakłada ich usunięcia.
 
 **Szkic:** _Legalność wprowadzenia i dalszego trwania stanu nadzwyczajnego podlega obowiązkowej, szybkiej kontroli niezależnego sądu. Każde przedłużenie wymaga odrębnego uzasadnienia, a środki wygasają wraz z ustaniem przesłanek._
 
@@ -197,4 +197,4 @@ Odczytane automatycznie z pełnych artykułów 179 konstytucji (z cytatem sprawd
 - Liczby pochodzą z eksperckiego kodowania Comparative Constitutions Project w wydaniach Constitute (jedna obowiązująca konstytucja na państwo). Brak oznaczenia nie dowodzi braku przepisu.
 - Częstość nie jest dowodem skuteczności: rozwiązanie może być popularne i nie działać albo rzadkie i dobre.
 - Siła normy i streszczenia nadał model językowy (Claude Opus 5.5) z zamkniętej listy; służą nawigacji, nie są oceną prawną.
-- Propozycje są autorskim materiałem do debaty, nie projektem ustawy.
+- Propozycje wygenerował model AI (Claude, Anthropic), nie autor narzędzia; to materiał do debaty, nie projekt ustawy.

@@ -28,7 +28,11 @@ class PolandViewTests(unittest.TestCase):
         self.assertEqual(items["P07"]["change"], "jest")
         self.assertIn("nie przyznaje", items["P19"]["poland"])
         self.assertIn("przepisach przejściowych", items["P06"]["poland"])
-        self.assertIn("autorską", items["P13"]["implementation"])
+        self.assertIn("przygotowaną przez AI", items["P13"]["implementation"])
+        page = (HERE / "index.html").read_text()
+        self.assertIn("ai-notice", page)
+        self.assertIn("Nie są propozycjami ani poglądami autora narzędzia", page)
+        self.assertNotIn("autorsk", page)
 
     def test_every_inspiration_matches_the_archive_and_identifies_drafts(self):
         atlas = {e["id"]: e for e in json.loads((HERE.parent / "zapisy.json").read_text())}

@@ -87,7 +87,7 @@ def prepare():
 
 def markdown():
     lines = ["# Co Polska mogłaby wdrożyć w nowej konstytucji", "", "Opracowanie porównawcze, 2026-11-01. Wersja robocza do debaty publicznej.", "",
-        "24 propozycje na podstawie atlasu 130 zapisów. Każdy szkic jest autorski: nie stanowi cytatu z obcej konstytucji ani gotowej, uzgodnionej ustawy konstytucyjnej.", "",
+        "24 propozycje na podstawie atlasu 130 zapisów. **Propozycje i szkice przepisów wygenerował model AI (Claude, Anthropic), nie autor narzędzia.** Nie wyrażają poglądów autora. Szkic nie stanowi cytatu z obcej konstytucji ani gotowej, uzgodnionej ustawy konstytucyjnej.", "",
         "## Najważniejsze ustalenia", "",
         "- Zachować już istniejące gwarancje, w tym godność, proporcjonalność, konstruktywne wotum nieufności i cywilną kontrolę wojska.",
         "- Priorytetem jest skuteczność ochrony praw, niezależna kontrola i jawność finansów, a nie sama liczba nowych deklaracji.",
@@ -95,7 +95,7 @@ def markdown():
         "- Prawo do wody, inicjatywa konstytucyjna obywateli i klauzula rdzenia wymagają osobnych decyzji politycznych oraz testów skutków.",
         "- Część propozycji można wdrożyć ustawą i wykonaniem obecnej Konstytucji; nowy tekst nie jest warunkiem każdej poprawy.", "",
         "## Założenia i granice", "",
-        "Przyjmuję demokratyczne, pluralistyczne państwo z ochroną praw, pokojową zmianą władzy i zdolnością obrony. Zachowuję jednolity charakter Polski; wariant relacji prezydenta z rządem pozostawiam do debaty. Oceny są redakcyjne, a korzyści są hipotezami mechanizmów, nie dowiedzionymi skutkami transplantacji prawa.", "",
+        "Założenie: demokratyczne, pluralistyczne państwo z ochroną praw, pokojową zmianą władzy i zdolnością obrony. Polska pozostaje państwem jednolitym; wariant relacji prezydenta z rządem zostaje do debaty. Oceny wygenerował model AI, a korzyści są hipotezami mechanizmów, nie dowiedzionymi skutkami transplantacji prawa.", "",
         f"Stan polskiego tekstu porównano z [metryką ELI]({PL_URL}) i [tekstem ujednoliconym]({PDF_URL}), pobranymi 2026-11-01. Opracowanie PDF jest datowane 2015-01-07; aktualna metryka wskazuje zmiany z 2006 i 2009 r. Nie mylić daty aktualizacji metryki z nowelizacją. [Kopia lokalna](sources/konstytucja-rp-ujednolicony.pdf).", "",
         "Źródła zagraniczne to wskazane wydania archiwalne, nie potwierdzenie ich dzisiejszego obowiązywania. Islandia 2011 i Chile 2022 są projektami. Nie wykonano przeglądu całego orzecznictwa, prawa zwykłego, kosztorysu ani kompletnej kontroli zobowiązań międzynarodowych.", "",
         "## Sześć punktów na początek", ""]
@@ -106,13 +106,13 @@ def markdown():
             " · ".join(LABELS[name][p[name]] for name in ("domain", "verdict", "change", "level")), "",
             f"**W Polsce dziś:** {p['poland']}", "",
             "Podstawa: " + ", ".join(f"[art. {n}](sources/konstytucja-rp.html#art-{n})" for n in p["polish_articles"]) + ".", "",
-            f"**Szkic autorski:** {p['draft']}", "", f"**Możliwa korzyść:** {p['benefit']}", "",
+            f"**Szkic wygenerowany przez AI:** {p['draft']}", "", f"**Możliwa korzyść:** {p['benefit']}", "",
             f"**Ryzyko:** {p['risk']}", "", f"**Niezbędne zabezpieczenia:** {p['safeguards']}", "",
             f"**Wdrożenie i różnica wobec inspiracji:** {p['implementation']}", "", "**Źródła inspiracji:**", ""]
         for s in p["sources"]:
             lines += [f"- [{s['id']}: {s['country']}, {s['provision']}](../ATLAS.html#{s['id'].lower()}); {s['document_title']}; {s['period']}. [Tekst źródłowy]({s['source_url']}) · [Kopia tekstu]({local(s['source_text_path'])})."]
         lines += [""]
-    lines += ["## Osiem wzorców, których nie rekomenduję", ""]
+    lines += ["## Osiem wzorców, które nie są rekomendowane", ""]
     for item in AVOID:
         links = ", ".join(f"[{key}](../ATLAS.html#{key.lower()})" for key in item["inspirations"])
         lines += [f"### {item['id']}. {item['title']}", "", f"**Waga ryzyka: {item['severity']}.** {item['reason']}", "", f"**Zamiast tego:** {item['alternative']}", "", f"Inspiracje ostrzegawcze: {links}.", ""]
@@ -142,7 +142,7 @@ def markdown():
         "6. W ramach obecnego porządku punktem odniesienia dla zmiany jest art. 235. Nie zakładać, że zwykłe referendum z art. 125 samo zastępuje ten tryb; całościowe zastąpienie Konstytucji wymaga osobnej analizy trybu i legitymizacji.", "",
         f"[Konstytucja RP, metryka]({PL_URL}) · [TUE, źródło zobowiązań europejskich]({EU_URL}) · [Interaktywny widok](index.html) · [Dane JSON](propozycje.json) · [CSV](propozycje.csv)", "",
         "## Metoda", "",
-        "Selekcja redakcyjna z istniejącego atlasu. Dla każdej propozycji zapisano identyfikatory inspiracji, dokładne wydania, polskie przepisy porównawcze, własny szkic, mechanizm korzyści, ryzyko i zabezpieczenia. Budowa sprawdza sumy tekstów inspiracji oraz obecność wszystkich polskich artykułów. Nie jest to automatyczna analiza całego archiwum ani pełny projekt aktu prawnego. Kategorie i rekomendacje nie są rankingiem państw lub partii.", ""]
+        "Selekcję z istniejącego atlasu, oceny i szkice przygotował model AI (Claude, Anthropic); autor narzędzia ich nie redagował ani nie zatwierdzał. Dla każdej propozycji zapisano identyfikatory inspiracji, dokładne wydania, polskie przepisy porównawcze, szkic AI, mechanizm korzyści, ryzyko i zabezpieczenia. Budowa sprawdza sumy tekstów inspiracji oraz obecność wszystkich polskich artykułów. Nie jest to automatyczna analiza całego archiwum ani pełny projekt aktu prawnego. Kategorie i rekomendacje nie są rankingiem państw lub partii.", ""]
     (HERE / "POLSKA.md").write_text("\n".join(lines))
 
 
@@ -153,12 +153,12 @@ def html_view():
         badges = "".join(f'<span class="badge {p[name]}">{escape(LABELS[name][p[name]])}</span>' for name in ("verdict", "change", "level"))
         sources = "".join(f"<li>{source_links(s)}</li>" for s in p["sources"])
         meta = escape(json.dumps({"id": f"propozycja-{p['id']}", "type": "propozycja", "title": f"{p['id']}: {p['title']}", "anchor": p['id'].lower(),
-                                  "cite": f"Konstytucje świata, Dla Polski, propozycja {p['id']} (opracowanie redakcyjne do debaty, 2026-11-01)"}, ensure_ascii=False))
+                                  "cite": f"Konstytucje świata, Dla Polski, propozycja {p['id']} (propozycja wygenerowana przez AI, 2026-11-01)"}, ensure_ascii=False))
         cards.append(f'''<article class="proposal" id="{p['id'].lower()}" data-id="{p['id']}" data-teczka="{meta}">
 <div class="card-top"><span class="eyebrow">{p['id']} / {escape(LABELS['domain'][p['domain']])}</span><span class="card-actions">{issue_link(f"Propozycja {p['id']}: {p['title']} (polska/index.html#{p['id'].lower()})")}<label class="choose"><input type="checkbox" data-compare="{p['id']}"> Porównaj</label></span></div>
 <h2><a href="#{p['id'].lower()}">{escape(p['title'])}</a></h2><div class="badges">{badges}</div>
 <h3>W Polsce dziś</h3><p>{escape(p['poland'])}</p><p class="references">Konstytucja RP: {pl_links(p['polish_articles'])}.</p>
-<div class="draft"><h3>Szkic autorski <span>do dalszego opracowania</span></h3><p data-teczka-text>{escape(p['draft'])}</p></div>
+<div class="draft"><h3>Szkic wygenerowany przez AI <span>nie autora narzędzia; do dalszego opracowania</span></h3><p data-teczka-text>{escape(p['draft'])}</p></div>
 <h3>Co może dać</h3><p>{escape(p['benefit'])}</p><div class="risk"><h3>Główne ryzyko</h3><p>{escape(p['risk'])}</p></div>{world.card_block(p['id'], evidence, topic_labels, review)}{world.path_block(p)}
 <details><summary>Zabezpieczenia, wdrożenie i źródła</summary><h3>Niezbędne zabezpieczenia</h3><p>{escape(p['safeguards'])}</p><h3>Wdrożenie i granice inspiracji</h3><p>{escape(p['implementation'])}</p><h3>Źródła zagraniczne</h3><ul class="sources">{sources}</ul></details></article>''')
     negative = "".join(f'''<article class="avoid"><span class="eyebrow">{item['id']} / ryzyko {item['severity']}</span><h3>{escape(item['title'])}</h3><p>{escape(item['reason'])}</p><p><strong>Lepszy kierunek:</strong> {escape(item['alternative'])}</p><details><summary>Źródła ostrzegawcze</summary><ul class="sources">{''.join('<li>' + source_links(s) + '</li>' for s in item['source_entries'])}</ul></details></article>''' for item in AVOID)

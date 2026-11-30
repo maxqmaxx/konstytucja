@@ -18,7 +18,7 @@ add(1, "Wąski rdzeń konstytucji odporny na demontaż", "ustroj", "debata", "no
     "Utrudnia wykorzystanie poprawnie przeprowadzonej poprawki do likwidacji demokracji i praw jej przeciwników.",
     "Zbyt szeroka klauzula zamrozi zwykłe wybory polityczne i da organowi kontroli nadmierną władzę nad przyszłymi pokoleniami.",
     "Zamknąć katalog do podstawowych praw i pokojowej zmiany władzy. Nie utrwalać partii, modelu podatków, religii ani konkretnej struktury urzędów. Kontrola musi być niezależna i publicznie uzasadniana.",
-    "To wybór ustrojowy wymagający szerokiej zgody, a nie techniczna korekta. Niemiecki katalog chroni także federalizm; dla Polski proponuję własny, węższy katalog.")
+    "To wybór ustrojowy wymagający szerokiej zgody, a nie techniczna korekta. Niemiecki katalog chroni także federalizm; dla Polski propozycja zakłada własny, węższy katalog.")
 
 add(2, "Proporcjonalność i godność jako wiążące reguły", "prawa", "zachowac", "jest", "konstytucja",
     "A051 A120", [8, 30, 31, 45, 77],
@@ -49,7 +49,7 @@ add(4, "Ochrona sądów i organów kontroli przed przejęciem", "ustroj", "rekom
 
 add(5, "Stan nadzwyczajny z automatycznym przeglądem", "ustroj", "rekomendowane", "wzmocnienie", "konstytucja",
     "A031 A094 A114", [228, 229, 230, 231, 232, 233, 234],
-    "Rozdział XI już ogranicza stany nadzwyczajne, chroni wskazane prawa i zakazuje zmiany Konstytucji w ich czasie. Stan wyjątkowy ma odrębne limity w art. 230; nie proponuję ich usuwać.",
+    "Rozdział XI już ogranicza stany nadzwyczajne, chroni wskazane prawa i zakazuje zmiany Konstytucji w ich czasie. Stan wyjątkowy ma odrębne limity w art. 230; propozycja nie zakłada ich usunięcia.",
     "Legalność wprowadzenia i dalszego trwania stanu nadzwyczajnego podlega obowiązkowej, szybkiej kontroli niezależnego sądu. Każde przedłużenie wymaga odrębnego uzasadnienia, a środki wygasają wraz z ustaniem przesłanek.",
     "Uzupełnia kontrolę polityczną o sprawdzenie, czy wyjątkowe środki nadal są potrzebne.",
     "Nierealistyczny termin może paraliżować reakcję na wojnę. Kontrola pozorna może zaś zalegalizować trwały wyjątek.",
@@ -63,7 +63,7 @@ add(6, "Limit kadencji bez wyjątków dla urzędującej osoby", "ustroj", "rekom
     "Ogranicza możliwość pisania ustroju pod aktualnego przywódcę i zachowuje przewidywalność sukcesji.",
     "Niejasne reguły częściowej kadencji i zastępstwa mogą stworzyć nową lukę albo nieproporcjonalną dyskwalifikację.",
     "Wprost zdefiniować kadencję przerwaną, czasowe zastępstwo i wejście w życie. Zachować prawo do sądowej kontroli kwalifikacji wyborczej.",
-    "Meksyk pokazuje bardzo restrykcyjny limit, Rosja i Rwanda w wybranych wydaniach pokazują ryzyko wyjątków. Nie proponuję meksykańskiego zakazu każdej reelekcji.")
+    "Meksyk pokazuje bardzo restrykcyjny limit, Rosja i Rwanda w wybranych wydaniach pokazują ryzyko wyjątków. Propozycja nie obejmuje meksykańskiego zakazu każdej reelekcji.")
 
 add(7, "Stabilny rząd usuwany przez wybór następcy", "ustroj", "zachowac", "jest", "konstytucja",
     "A037", [154, 155, 158],
@@ -117,7 +117,7 @@ add(12, "Raport o dobrostanie, który można sprawdzić", "potencjal", "rekomend
     "Pozwala oceniać rozwój także poza bieżącym PKB i porównać obietnice z mierzalnymi rezultatami.",
     "Jeden wskaźnik szczęścia może ukryć koszty, nierówności lub zostać narzędziem propagandy.",
     "Używać zestawu wskaźników, pokazywać rozkłady i niepewność, publikować metodę. Raport nie może ograniczać praw jednostki w imię zbiorowego szczęścia.",
-    "Najpierw pilotaż ustawowy i niezależna statystyka. Nie rekomenduję rozbudowanego konstytucyjnego indeksu szczęścia ani obowiązku bycia szczęśliwym.")
+    "Najpierw pilotaż ustawowy i niezależna statystyka. Nie jest rekomendowany rozbudowany konstytucyjny indeks szczęścia ani obowiązek bycia szczęśliwym.")
 
 add(13, "Prawo do wyjaśnienia decyzji opartej na danych", "prawa", "rekomendowane", "wzmocnienie", "konstytucja",
     "A055 A053", [47, 49, 51, 77],
@@ -126,7 +126,7 @@ add(13, "Prawo do wyjaśnienia decyzji opartej na danych", "prawa", "rekomendowa
     "Ułatwia wykrycie błędnych danych i zakwestionowanie odmowy świadczenia, uprawnienia lub dostępu do usługi.",
     "Ogólne żądanie ujawnienia całego kodu może naruszać bezpieczeństwo i nie dawać zrozumiałego wyjaśnienia.",
     "Wyjaśnienie ma dotyczyć podstaw decyzji i wpływu danych; chronić dane innych osób oraz kontrolowaną tajemnicę. Odwołanie musi pozwalać zmienić rozstrzygnięcie, a nie tylko potwierdzić wynik systemu.",
-    "Sformułowanie dotyczące automatyzacji jest adaptacją autorską; nie jest treścią brazylijskiego habeas data. Przed legislacją uzgodnić je z RODO, regulacjami AI i istniejącymi procedurami.", starter=True)
+    "Sformułowanie dotyczące automatyzacji jest adaptacją przygotowaną przez AI; nie jest treścią brazylijskiego habeas data. Przed legislacją uzgodnić je z RODO, regulacjami AI i istniejącymi procedurami.", starter=True)
 
 add(14, "Informacja potrzebna do obrony prawa także u prywatnego podmiotu", "prawa", "debata", "wzmocnienie", "konstytucja",
     "A053", [31, 47, 51, 61, 76],
@@ -144,7 +144,7 @@ add(15, "Egzekwowalna odpowiedzialność za środowisko i przyszłe pokolenia", 
     "Przenosi uwagę z nowego hasła na możliwość zakwestionowania decyzji i naprawienia szkody.",
     "Nieograniczona legitymacja procesowa i abstrakcyjny zakaz szkody mogą sparaliżować także potrzebne inwestycje.",
     "Określić próg istotności, podstawy naukowe, proporcjonalność i odpowiedzialność sprawcy. Uzgodnić zakres art. 81 i finansowanie ochrony.",
-    "Prawa natury z Ekwadoru są wariantem dalej idącym. Rekomenduję najpierw ochronę proceduralną i możliwość dochodzenia naprawy, bez kopiowania bhutańskiego progu 60% lasów.")
+    "Prawa natury z Ekwadoru są wariantem dalej idącym. Rekomendacja: najpierw ochrona proceduralna i możliwość dochodzenia naprawy, bez kopiowania bhutańskiego progu 60% lasów.")
 
 add(16, "Podstawowy dostęp do wody i sanitacji", "prawa", "debata", "nowe", "konstytucja",
     "A104", [31, 64, 68, 74, 81],
@@ -153,7 +153,7 @@ add(16, "Podstawowy dostęp do wody i sanitacji", "prawa", "debata", "nowe", "ko
     "Ustanawia czytelny cel ochrony na czas ubóstwa, suszy i awarii infrastruktury.",
     "Nieograniczone prawo do darmowej wody może przerzucić koszty na innych odbiorców i osłabiać inwestycje.",
     "Rozróżnić podstawowe minimum i pozostałe zużycie; określić finansowanie, standard jakości i tryb awaryjny. Nie tworzyć automatycznego monopolu właścicielskiego.",
-    "Z Urugwaju przejmuję cel ochrony dostępu. Zastrzeżenie usług dla podmiotów państwowych jest osobną decyzją, której tu nie rekomenduję.")
+    "Z Urugwaju przejęty jest cel ochrony dostępu. Zastrzeżenie usług dla podmiotów państwowych jest osobną decyzją, której tu nie rekomendujemy.")
 
 add(17, "Prawa społeczne z obowiązkiem wykazania postępu", "prawa", "debata", "wzmocnienie", "konstytucja",
     "A050 A048", [67, 68, 75, 77, 81],
@@ -162,7 +162,7 @@ add(17, "Prawa społeczne z obowiązkiem wykazania postępu", "prawa", "debata",
     "Pozwala pytać o plan, priorytety i skutki bez obiecywania każdemu natychmiastowego mieszkania na koszt państwa.",
     "Sądy mogą przejąć decyzje o podziale budżetu albo pozostać bezradne wobec ogólnikowego powołania się na brak środków.",
     "Określić standard kontroli, obowiązek pokazania zasobów i ochronę przed arbitralnością. Wymagać planu naprawy, pozostawiając władzom wybór zgodnych z prawami środków.",
-    "RPA jest inspiracją testu rozsądnych działań. Nigeria pokazuje przeciwny biegun ograniczenia sądowego dochodzenia celów; nie rekomenduję wyłączenia całej ochrony socjalnej.")
+    "RPA jest inspiracją testu rozsądnych działań. Nigeria pokazuje przeciwny biegun ograniczenia sądowego dochodzenia celów; wyłączenie całej ochrony socjalnej nie jest rekomendowane.")
 
 add(18, "Równość obejmująca neuroróżnorodność i autonomię", "prawa", "debata", "wzmocnienie", "ustawa",
     "A123", [30, 32, 47, 69, 70],
@@ -189,7 +189,7 @@ add(20, "Obywatelskie referendum kontrolujące ustawę", "udzial", "debata", "no
     "Daje narzędzie reakcji między wyborami i może wymuszać lepsze uzasadnianie kontrowersyjnych ustaw.",
     "Może wzmacniać kampanie oparte na dezinformacji, utrudniać budżetowanie i skłaniać do bojkotu przy źle wybranym progu frekwencji.",
     "Ustalić wyłączenia, termin, finansowanie kampanii, neutralną informację i kontrolę pytania. Nie dopuszczać prostego głosowania odbierającego mniejszościom podstawowe prawa.",
-    "Wariant islandzki jest projektem. Szwajcarski mechanizm wymaga dopasowania do polskiej skali i ustroju; nie rekomenduję przeniesienia progów ani automatycznego zawieszania każdej ustawy.")
+    "Wariant islandzki jest projektem. Szwajcarski mechanizm wymaga dopasowania do polskiej skali i ustroju; przeniesienie progów ani automatyczne zawieszanie każdej ustawy nie są rekomendowane.")
 
 add(21, "Uczestnictwo w budżecie z obowiązkiem odpowiedzi", "udzial", "rekomendowane", "wzmocnienie", "ustawa",
     "A057", [4, 61, 63, 167, 219],
@@ -198,7 +198,7 @@ add(21, "Uczestnictwo w budżecie z obowiązkiem odpowiedzi", "udzial", "rekomen
     "Zwiększa szansę wykrycia kosztów i potrzeb pomijanych przy podejmowaniu decyzji.",
     "Konsultacje mogą stać się rytuałem, premiować najgłośniejsze grupy albo ujawniać szczegóły chronione ze względów bezpieczeństwa.",
     "Zapewnić dostępność, realistyczny czas i odpowiedź na argumenty. Rozróżnić konsultację, budżet obywatelski i decyzję parlamentu; kontrolować wyjątki niejawności.",
-    "Rekomenduję najpierw ustawowy standard konsultacji. Konstytucja może chronić ogólną zasadę jawności, bez przenoszenia całego budżetu do głosowań internetowych.")
+    "Rekomendacja: najpierw ustawowy standard konsultacji. Konstytucja może chronić ogólną zasadę jawności, bez przenoszenia całego budżetu do głosowań internetowych.")
 
 add(22, "Ciągłość państwa także podczas utraty infrastruktury", "potencjal", "rekomendowane", "wzmocnienie", "ustawa",
     "A129", [5, 26, 126, 146, 228, 234],
@@ -216,7 +216,7 @@ add(23, "Dostęp do służby publicznej bez rodzinnych przywilejów", "udzial", 
     "Wzmacnia profesjonalizm i zaufanie do awansu opartego na kwalifikacjach.",
     "Ogólny zakaz dynastii może karać za pokrewieństwo i naruszać prawo wyboru kandydatów przez obywateli.",
     "Rozróżnić zawodową administrację i stanowiska pochodzące z wyboru. Stosować wyłączenie decydenta, kontrolę konkursu i odwołanie, zamiast dziedzicznej dyskwalifikacji.",
-    "Filipiny są inspiracją problemu, nie gotowym polskim przepisem. Rekomenduję wykonanie ustawowe, z odrębnym uregulowaniem stanowisk politycznych i zarządzania podmiotami publicznymi.")
+    "Filipiny są inspiracją problemu, nie gotowym polskim przepisem. Rekomendacja: wykonanie ustawowe, z odrębnym uregulowaniem stanowisk politycznych i zarządzania podmiotami publicznymi.")
 
 add(24, "Jasny podział kompetencji prezydenta i rządu", "ustroj", "debata", "wzmocnienie", "konstytucja",
     "A063 A119", [10, 126, 133, 144, 146, 189],
@@ -225,7 +225,7 @@ add(24, "Jasny podział kompetencji prezydenta i rządu", "ustroj", "debata", "w
     "Może zmniejszyć koszt sprzecznych poleceń i sporów o reprezentowanie państwa.",
     "Odebranie prezydentowi kompetencji przy zachowaniu silnego mandatu wyborczego może tworzyć nową frustrację, a arbitraż może zostać upolityczniony.",
     "Wybrać spójny model wraz ze sposobem wyboru, wetem, kontrasygnatą i odpowiedzialnością. Nie łączyć dominującego prezydenta, słabego parlamentu i fasadowej kontroli.",
-    "To wariant do debaty, nie teza, że obecna Konstytucja nie dzieli kompetencji. Ekwador i San Marino pokazują inne konstrukcje; nie kopiuję wzajemnego skracania kadencji ani dwóch głów państwa.")
+    "To wariant do debaty, nie teza, że obecna Konstytucja nie dzieli kompetencji. Ekwador i San Marino pokazują inne konstrukcje; propozycja nie kopiuje wzajemnego skracania kadencji ani dwóch głów państwa.")
 
 
 AVOID = [
