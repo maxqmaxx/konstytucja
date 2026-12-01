@@ -87,17 +87,17 @@ def prepare():
 def markdown():
     lines = ["# Co Polska mogłaby wdrożyć w nowej konstytucji", "", "Opracowanie porównawcze, 2026-11-01. Wersja robocza do debaty publicznej.", "",
         "24 propozycje na podstawie atlasu 130 zapisów. **Propozycje i szkice przepisów wygenerował model AI (Claude, Anthropic), nie autor narzędzia.** Nie wyrażają poglądów autora. Szkic nie stanowi cytatu z obcej konstytucji ani gotowej, uzgodnionej ustawy konstytucyjnej.", "",
-        "## Najważniejsze ustalenia", "",
-        "- Zachować już istniejące gwarancje, w tym godność, proporcjonalność, konstruktywne wotum nieufności i cywilną kontrolę wojska.",
-        "- Priorytetem jest skuteczność ochrony praw, niezależna kontrola i jawność finansów, a nie sama liczba nowych deklaracji.",
-        "- Oddzielić moc państwa jako zdolność do działania od niekontrolowanej władzy jego przywódcy.",
+        "## Główne wątki propozycji AI", "",
+        "- Propozycje zakładają zachowanie istniejących gwarancji, w tym godności, proporcjonalności, konstruktywnego wotum nieufności i cywilnej kontroli wojska.",
+        "- Większość propozycji dotyczy skuteczności ochrony praw, niezależnej kontroli i jawności finansów, a nie nowych deklaracji.",
+        "- Propozycje oddzielają moc państwa jako zdolność do działania od niekontrolowanej władzy jego przywódcy.",
         "- Prawo do wody, inicjatywa konstytucyjna obywateli i klauzula rdzenia wymagają osobnych decyzji politycznych oraz testów skutków.",
         "- Część propozycji można wdrożyć ustawą i wykonaniem obecnej Konstytucji; nowy tekst nie jest warunkiem każdej poprawy.", "",
         "## Założenia i granice", "",
         "Założenie: demokratyczne, pluralistyczne państwo z ochroną praw, pokojową zmianą władzy i zdolnością obrony. Polska pozostaje państwem jednolitym; wariant relacji prezydenta z rządem zostaje do debaty. Korzyści są hipotezami mechanizmów, nie dowiedzionymi skutkami transplantacji prawa.", "",
         f"Stan polskiego tekstu porównano z [metryką ELI]({PL_URL}) i [tekstem ujednoliconym]({PDF_URL}), pobranymi 2026-11-01. Opracowanie PDF jest datowane 2015-01-07; aktualna metryka wskazuje zmiany z 2006 i 2009 r. Nie mylić daty aktualizacji metryki z nowelizacją. [Kopia lokalna](sources/konstytucja-rp-ujednolicony.pdf).", "",
         "Źródła zagraniczne to wskazane wydania archiwalne, nie potwierdzenie ich dzisiejszego obowiązywania. Islandia 2011 i Chile 2022 są projektami. Nie wykonano przeglądu całego orzecznictwa, prawa zwykłego, kosztorysu ani kompletnej kontroli zobowiązań międzynarodowych.", "",
-        "## Sześć punktów na początek", ""]
+        "## Sześć przykładów do pierwszego przeglądu", "", "Wybór AI z różnych obszarów. To nie jest kolejność ważności.", ""]
     lines += [f"- [{p['id']}. {p['title']}](#{p['id'].lower()})" for p in PROPOSALS if p["starter"]]
     lines += ["", "## Propozycje", ""]
     for p in PROPOSALS:
@@ -111,10 +111,10 @@ def markdown():
         for s in p["sources"]:
             lines += [f"- [{s['id']}: {s['country']}, {s['provision']}](../ATLAS.html#{s['id'].lower()}); {s['document_title']}; {s['period']}. [Tekst źródłowy]({s['source_url']}) · [Kopia tekstu]({local(s['source_text_path'])})."]
         lines += [""]
-    lines += ["## Osiem wzorców, które nie są rekomendowane", ""]
+    lines += ["## Osiem wzorców z wysokim ryzykiem nadużycia", ""]
     for item in AVOID:
         links = ", ".join(f"[{key}](../ATLAS.html#{key.lower()})" for key in item["inspirations"])
-        lines += [f"### {item['id']}. {item['title']}", "", f"**Waga ryzyka: {item['severity']}.** {item['reason']}", "", f"**Zamiast tego:** {item['alternative']}", "", f"Inspiracje ostrzegawcze: {links}.", ""]
+        lines += [f"### {item['id']}. {item['title']}", "", f"**Waga ryzyka: {item['severity']}.** {item['reason']}", "", f"**Wariant o mniejszym ryzyku:** {item['alternative']}", "", f"Inspiracje ostrzegawcze: {links}.", ""]
     lines += ["## Mechanizmy, wykonalność i warunki niepowodzenia", "",
         "Ocena jakościowa. Prawdopodobieństwo dotyczy możliwości uruchomienia mechanizmu przy zapewnionym finansowaniu i kontroli; nie jest prognozą liczbową sukcesu państwa.", "",
         "| Mechanizm | Prawdopodobieństwo zadziałania | Potencjalny wpływ | Sterowalność | Co podważy korzyść |", "|---|---|---|---|---|",
@@ -160,7 +160,7 @@ def html_view():
 <div class="draft"><h3>Szkic wygenerowany przez AI <span>nie autora narzędzia; do dalszego opracowania</span></h3><p data-teczka-text>{escape(p['draft'])}</p></div>
 <h3>Co może dać</h3><p>{escape(p['benefit'])}</p><div class="risk"><h3>Główne ryzyko</h3><p>{escape(p['risk'])}</p></div>{world.card_block(p['id'], evidence, topic_labels, review)}{world.path_block(p)}
 <details><summary>Zabezpieczenia, wdrożenie i źródła</summary><h3>Niezbędne zabezpieczenia</h3><p>{escape(p['safeguards'])}</p><h3>Wdrożenie i granice inspiracji</h3><p>{escape(p['implementation'])}</p><h3>Źródła zagraniczne</h3><ul class="sources">{sources}</ul></details></article>''')
-    negative = "".join(f'''<article class="avoid"><span class="eyebrow">{item['id']} / ryzyko {item['severity']}</span><h3>{escape(item['title'])}</h3><p>{escape(item['reason'])}</p><p><strong>Lepszy kierunek:</strong> {escape(item['alternative'])}</p><details><summary>Źródła ostrzegawcze</summary><ul class="sources">{''.join('<li>' + source_links(s) + '</li>' for s in item['source_entries'])}</ul></details></article>''' for item in AVOID)
+    negative = "".join(f'''<article class="avoid"><span class="eyebrow">{item['id']} / ryzyko {item['severity']}</span><h3>{escape(item['title'])}</h3><p>{escape(item['reason'])}</p><p><strong>Wariant o mniejszym ryzyku:</strong> {escape(item['alternative'])}</p><details><summary>Źródła ostrzegawcze</summary><ul class="sources">{''.join('<li>' + source_links(s) + '</li>' for s in item['source_entries'])}</ul></details></article>''' for item in AVOID)
     starter = "".join(f'<a href="#{p["id"].lower()}"><span>{p["id"]}</span>{escape(p["title"])}</a>' for p in PROPOSALS if p["starter"])
     page = (HERE / "template.html").read_text()
     embedded = json.dumps({"items": [{k: v for k, v in p.items() if k != "sources"} for p in PROPOSALS], "labels": LABELS}, ensure_ascii=False).replace("<", "\\u003c")

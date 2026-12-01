@@ -117,7 +117,7 @@ add(12, "Raport o dobrostanie, który można sprawdzić", "potencjal", "wzmocnie
     "Pozwala oceniać rozwój także poza bieżącym PKB i porównać obietnice z mierzalnymi rezultatami.",
     "Jeden wskaźnik szczęścia może ukryć koszty, nierówności lub zostać narzędziem propagandy.",
     "Używać zestawu wskaźników, pokazywać rozkłady i niepewność, publikować metodę. Raport nie może ograniczać praw jednostki w imię zbiorowego szczęścia.",
-    "Najpierw pilotaż ustawowy i niezależna statystyka. Nie jest rekomendowany rozbudowany konstytucyjny indeks szczęścia ani obowiązek bycia szczęśliwym.")
+    "Najpierw pilotaż ustawowy i niezależna statystyka. Ten wariant nie obejmuje rozbudowanego konstytucyjnego indeksu szczęścia ani obowiązku bycia szczęśliwym.")
 
 add(13, "Prawo do wyjaśnienia decyzji opartej na danych", "prawa", "wzmocnienie", "konstytucja",
     "A055 A053", [47, 49, 51, 77],
@@ -144,7 +144,7 @@ add(15, "Egzekwowalna odpowiedzialność za środowisko i przyszłe pokolenia", 
     "Przenosi uwagę z nowego hasła na możliwość zakwestionowania decyzji i naprawienia szkody.",
     "Nieograniczona legitymacja procesowa i abstrakcyjny zakaz szkody mogą sparaliżować także potrzebne inwestycje.",
     "Określić próg istotności, podstawy naukowe, proporcjonalność i odpowiedzialność sprawcy. Uzgodnić zakres art. 81 i finansowanie ochrony.",
-    "Prawa natury z Ekwadoru są wariantem dalej idącym. Rekomendacja: najpierw ochrona proceduralna i możliwość dochodzenia naprawy, bez kopiowania bhutańskiego progu 60% lasów.")
+    "Prawa natury z Ekwadoru są wariantem dalej idącym. Wariant ostrożniejszy: najpierw ochrona proceduralna i możliwość dochodzenia naprawy, bez kopiowania bhutańskiego progu 60% lasów.")
 
 add(16, "Podstawowy dostęp do wody i sanitacji", "prawa", "nowe", "konstytucja",
     "A104", [31, 64, 68, 74, 81],
@@ -153,7 +153,7 @@ add(16, "Podstawowy dostęp do wody i sanitacji", "prawa", "nowe", "konstytucja"
     "Ustanawia czytelny cel ochrony na czas ubóstwa, suszy i awarii infrastruktury.",
     "Nieograniczone prawo do darmowej wody może przerzucić koszty na innych odbiorców i osłabiać inwestycje.",
     "Rozróżnić podstawowe minimum i pozostałe zużycie; określić finansowanie, standard jakości i tryb awaryjny. Nie tworzyć automatycznego monopolu właścicielskiego.",
-    "Z Urugwaju przejęty jest cel ochrony dostępu. Zastrzeżenie usług dla podmiotów państwowych jest osobną decyzją, której tu nie rekomendujemy.")
+    "Z Urugwaju przejęty jest cel ochrony dostępu. Zastrzeżenie usług dla podmiotów państwowych jest osobną decyzją poza zakresem tej propozycji.")
 
 add(17, "Prawa społeczne z obowiązkiem wykazania postępu", "prawa", "wzmocnienie", "konstytucja",
     "A050 A048", [67, 68, 75, 77, 81],
@@ -162,7 +162,7 @@ add(17, "Prawa społeczne z obowiązkiem wykazania postępu", "prawa", "wzmocnie
     "Pozwala pytać o plan, priorytety i skutki bez obiecywania każdemu natychmiastowego mieszkania na koszt państwa.",
     "Sądy mogą przejąć decyzje o podziale budżetu albo pozostać bezradne wobec ogólnikowego powołania się na brak środków.",
     "Określić standard kontroli, obowiązek pokazania zasobów i ochronę przed arbitralnością. Wymagać planu naprawy, pozostawiając władzom wybór zgodnych z prawami środków.",
-    "RPA jest inspiracją testu rozsądnych działań. Nigeria pokazuje przeciwny biegun ograniczenia sądowego dochodzenia celów; wyłączenie całej ochrony socjalnej nie jest rekomendowane.")
+    "RPA jest inspiracją testu rozsądnych działań. Nigeria pokazuje przeciwny biegun ograniczenia sądowego dochodzenia celów; wyłączenie całej ochrony socjalnej z kontroli sądowej to wariant skrajny.")
 
 add(18, "Równość obejmująca neuroróżnorodność i autonomię", "prawa", "wzmocnienie", "ustawa",
     "A123", [30, 32, 47, 69, 70],
@@ -189,7 +189,7 @@ add(20, "Obywatelskie referendum kontrolujące ustawę", "udzial", "nowe", "kons
     "Daje narzędzie reakcji między wyborami i może wymuszać lepsze uzasadnianie kontrowersyjnych ustaw.",
     "Może wzmacniać kampanie oparte na dezinformacji, utrudniać budżetowanie i skłaniać do bojkotu przy źle wybranym progu frekwencji.",
     "Ustalić wyłączenia, termin, finansowanie kampanii, neutralną informację i kontrolę pytania. Nie dopuszczać prostego głosowania odbierającego mniejszościom podstawowe prawa.",
-    "Wariant islandzki jest projektem. Szwajcarski mechanizm wymaga dopasowania do polskiej skali i ustroju; przeniesienie progów ani automatyczne zawieszanie każdej ustawy nie są rekomendowane.")
+    "Wariant islandzki jest projektem. Szwajcarski mechanizm wymaga dopasowania do polskiej skali i ustroju; ta propozycja nie zakłada przeniesienia progów ani automatycznego zawieszania każdej ustawy.")
 
 add(21, "Uczestnictwo w budżecie z obowiązkiem odpowiedzi", "udzial", "wzmocnienie", "ustawa",
     "A057", [4, 61, 63, 167, 219],
@@ -198,7 +198,7 @@ add(21, "Uczestnictwo w budżecie z obowiązkiem odpowiedzi", "udzial", "wzmocni
     "Zwiększa szansę wykrycia kosztów i potrzeb pomijanych przy podejmowaniu decyzji.",
     "Konsultacje mogą stać się rytuałem, premiować najgłośniejsze grupy albo ujawniać szczegóły chronione ze względów bezpieczeństwa.",
     "Zapewnić dostępność, realistyczny czas i odpowiedź na argumenty. Rozróżnić konsultację, budżet obywatelski i decyzję parlamentu; kontrolować wyjątki niejawności.",
-    "Rekomendacja: najpierw ustawowy standard konsultacji. Konstytucja może chronić ogólną zasadę jawności, bez przenoszenia całego budżetu do głosowań internetowych.")
+    "Wariant ostrożniejszy: najpierw ustawowy standard konsultacji. Konstytucja może chronić ogólną zasadę jawności, bez przenoszenia całego budżetu do głosowań internetowych.")
 
 add(22, "Ciągłość państwa także podczas utraty infrastruktury", "potencjal", "wzmocnienie", "ustawa",
     "A129", [5, 26, 126, 146, 228, 234],
@@ -216,7 +216,7 @@ add(23, "Dostęp do służby publicznej bez rodzinnych przywilejów", "udzial", 
     "Wzmacnia profesjonalizm i zaufanie do awansu opartego na kwalifikacjach.",
     "Ogólny zakaz dynastii może karać za pokrewieństwo i naruszać prawo wyboru kandydatów przez obywateli.",
     "Rozróżnić zawodową administrację i stanowiska pochodzące z wyboru. Stosować wyłączenie decydenta, kontrolę konkursu i odwołanie, zamiast dziedzicznej dyskwalifikacji.",
-    "Filipiny są inspiracją problemu, nie gotowym polskim przepisem. Rekomendacja: wykonanie ustawowe, z odrębnym uregulowaniem stanowisk politycznych i zarządzania podmiotami publicznymi.")
+    "Filipiny są inspiracją problemu, nie gotowym polskim przepisem. Wariant ostrożniejszy: wykonanie ustawowe, z odrębnym uregulowaniem stanowisk politycznych i zarządzania podmiotami publicznymi.")
 
 add(24, "Jasny podział kompetencji prezydenta i rządu", "ustroj", "wzmocnienie", "konstytucja",
     "A063 A119", [10, 126, 133, 144, 146, 189],

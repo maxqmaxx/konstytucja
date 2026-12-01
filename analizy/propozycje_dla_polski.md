@@ -4,11 +4,11 @@ Opracowanie porównawcze, 2026-11-01. Wersja robocza do debaty publicznej.
 
 24 propozycje na podstawie atlasu 130 zapisów. **Propozycje i szkice przepisów wygenerował model AI (Claude, Anthropic), nie autor narzędzia.** Nie wyrażają poglądów autora. Szkic nie stanowi cytatu z obcej konstytucji ani gotowej, uzgodnionej ustawy konstytucyjnej.
 
-## Najważniejsze ustalenia
+## Główne wątki propozycji AI
 
-- Zachować już istniejące gwarancje, w tym godność, proporcjonalność, konstruktywne wotum nieufności i cywilną kontrolę wojska.
-- Priorytetem jest skuteczność ochrony praw, niezależna kontrola i jawność finansów, a nie sama liczba nowych deklaracji.
-- Oddzielić moc państwa jako zdolność do działania od niekontrolowanej władzy jego przywódcy.
+- Propozycje zakładają zachowanie istniejących gwarancji, w tym godności, proporcjonalności, konstruktywnego wotum nieufności i cywilnej kontroli wojska.
+- Większość propozycji dotyczy skuteczności ochrony praw, niezależnej kontroli i jawności finansów, a nie nowych deklaracji.
+- Propozycje oddzielają moc państwa jako zdolność do działania od niekontrolowanej władzy jego przywódcy.
 - Prawo do wody, inicjatywa konstytucyjna obywateli i klauzula rdzenia wymagają osobnych decyzji politycznych oraz testów skutków.
 - Część propozycji można wdrożyć ustawą i wykonaniem obecnej Konstytucji; nowy tekst nie jest warunkiem każdej poprawy.
 
@@ -20,7 +20,9 @@ Stan polskiego tekstu porównano z [metryką ELI](https://eli.gov.pl/eli/DU/1997
 
 Źródła zagraniczne to wskazane wydania archiwalne, nie potwierdzenie ich dzisiejszego obowiązywania. Islandia 2011 i Chile 2022 są projektami. Nie wykonano przeglądu całego orzecznictwa, prawa zwykłego, kosztorysu ani kompletnej kontroli zobowiązań międzynarodowych.
 
-## Sześć punktów na początek
+## Sześć przykładów do pierwszego przeglądu
+
+Wybór AI z różnych obszarów. To nie jest kolejność ważności.
 
 - [P03. Szybka ochrona przed nieodwracalnym naruszeniem praw](#p03)
 - [P04. Ochrona sądów i organów kontroli przed przejęciem](#p04)
@@ -315,7 +317,7 @@ Podstawa: art. 61, art. 67, art. 68, art. 70, art. 74.
 
 **Niezbędne zabezpieczenia:** Używać zestawu wskaźników, pokazywać rozkłady i niepewność, publikować metodę. Raport nie może ograniczać praw jednostki w imię zbiorowego szczęścia.
 
-**Wdrożenie i różnica wobec inspiracji:** Najpierw pilotaż ustawowy i niezależna statystyka. Nie jest rekomendowany rozbudowany konstytucyjny indeks szczęścia ani obowiązek bycia szczęśliwym.
+**Wdrożenie i różnica wobec inspiracji:** Najpierw pilotaż ustawowy i niezależna statystyka. Ten wariant nie obejmuje rozbudowanego konstytucyjnego indeksu szczęścia ani obowiązku bycia szczęśliwym.
 
 **Źródła inspiracji:**
 
@@ -386,7 +388,7 @@ Podstawa: art. 5, art. 74, art. 81, art. 86.
 
 **Niezbędne zabezpieczenia:** Określić próg istotności, podstawy naukowe, proporcjonalność i odpowiedzialność sprawcy. Uzgodnić zakres art. 81 i finansowanie ochrony.
 
-**Wdrożenie i różnica wobec inspiracji:** Prawa natury z Ekwadoru są wariantem dalej idącym. Rekomendacja: najpierw ochrona proceduralna i możliwość dochodzenia naprawy, bez kopiowania bhutańskiego progu 60% lasów.
+**Wdrożenie i różnica wobec inspiracji:** Prawa natury z Ekwadoru są wariantem dalej idącym. Wariant ostrożniejszy: najpierw ochrona proceduralna i możliwość dochodzenia naprawy, bez kopiowania bhutańskiego progu 60% lasów.
 
 **Źródła inspiracji:**
 
@@ -411,7 +413,7 @@ Podstawa: art. 31, art. 64, art. 68, art. 74, art. 81.
 
 **Niezbędne zabezpieczenia:** Rozróżnić podstawowe minimum i pozostałe zużycie; określić finansowanie, standard jakości i tryb awaryjny. Nie tworzyć automatycznego monopolu właścicielskiego.
 
-**Wdrożenie i różnica wobec inspiracji:** Z Urugwaju przejęty jest cel ochrony dostępu. Zastrzeżenie usług dla podmiotów państwowych jest osobną decyzją, której tu nie rekomendujemy.
+**Wdrożenie i różnica wobec inspiracji:** Z Urugwaju przejęty jest cel ochrony dostępu. Zastrzeżenie usług dla podmiotów państwowych jest osobną decyzją poza zakresem tej propozycji.
 
 **Źródła inspiracji:**
 
@@ -434,7 +436,7 @@ Podstawa: art. 67, art. 68, art. 75, art. 77, art. 81.
 
 **Niezbędne zabezpieczenia:** Określić standard kontroli, obowiązek pokazania zasobów i ochronę przed arbitralnością. Wymagać planu naprawy, pozostawiając władzom wybór zgodnych z prawami środków.
 
-**Wdrożenie i różnica wobec inspiracji:** RPA jest inspiracją testu rozsądnych działań. Nigeria pokazuje przeciwny biegun ograniczenia sądowego dochodzenia celów; wyłączenie całej ochrony socjalnej nie jest rekomendowane.
+**Wdrożenie i różnica wobec inspiracji:** RPA jest inspiracją testu rozsądnych działań. Nigeria pokazuje przeciwny biegun ograniczenia sądowego dochodzenia celów; wyłączenie całej ochrony socjalnej z kontroli sądowej to wariant skrajny.
 
 **Źródła inspiracji:**
 
@@ -504,7 +506,7 @@ Podstawa: art. 4, art. 125, art. 235.
 
 **Niezbędne zabezpieczenia:** Ustalić wyłączenia, termin, finansowanie kampanii, neutralną informację i kontrolę pytania. Nie dopuszczać prostego głosowania odbierającego mniejszościom podstawowe prawa.
 
-**Wdrożenie i różnica wobec inspiracji:** Wariant islandzki jest projektem. Szwajcarski mechanizm wymaga dopasowania do polskiej skali i ustroju; przeniesienie progów ani automatyczne zawieszanie każdej ustawy nie są rekomendowane.
+**Wdrożenie i różnica wobec inspiracji:** Wariant islandzki jest projektem. Szwajcarski mechanizm wymaga dopasowania do polskiej skali i ustroju; ta propozycja nie zakłada przeniesienia progów ani automatycznego zawieszania każdej ustawy.
 
 **Źródła inspiracji:**
 
@@ -528,7 +530,7 @@ Podstawa: art. 4, art. 61, art. 63, art. 167, art. 219.
 
 **Niezbędne zabezpieczenia:** Zapewnić dostępność, realistyczny czas i odpowiedź na argumenty. Rozróżnić konsultację, budżet obywatelski i decyzję parlamentu; kontrolować wyjątki niejawności.
 
-**Wdrożenie i różnica wobec inspiracji:** Rekomendacja: najpierw ustawowy standard konsultacji. Konstytucja może chronić ogólną zasadę jawności, bez przenoszenia całego budżetu do głosowań internetowych.
+**Wdrożenie i różnica wobec inspiracji:** Wariant ostrożniejszy: najpierw ustawowy standard konsultacji. Konstytucja może chronić ogólną zasadę jawności, bez przenoszenia całego budżetu do głosowań internetowych.
 
 **Źródła inspiracji:**
 
@@ -574,7 +576,7 @@ Podstawa: art. 32, art. 60, art. 103, art. 107, art. 153.
 
 **Niezbędne zabezpieczenia:** Rozróżnić zawodową administrację i stanowiska pochodzące z wyboru. Stosować wyłączenie decydenta, kontrolę konkursu i odwołanie, zamiast dziedzicznej dyskwalifikacji.
 
-**Wdrożenie i różnica wobec inspiracji:** Filipiny są inspiracją problemu, nie gotowym polskim przepisem. Rekomendacja: wykonanie ustawowe, z odrębnym uregulowaniem stanowisk politycznych i zarządzania podmiotami publicznymi.
+**Wdrożenie i różnica wobec inspiracji:** Filipiny są inspiracją problemu, nie gotowym polskim przepisem. Wariant ostrożniejszy: wykonanie ustawowe, z odrębnym uregulowaniem stanowisk politycznych i zarządzania podmiotami publicznymi.
 
 **Źródła inspiracji:**
 
@@ -604,13 +606,13 @@ Podstawa: art. 10, art. 126, art. 133, art. 144, art. 146, art. 189.
 - A063: Ekwador, art. 148; Ecuador 2008 (rev. 2021); wydanie z archiwum. [Tekst źródłowy](https://www.constituteproject.org/constitution/Ecuador_2021?lang=en#s1147) · Kopia tekstu.
 - A119: San Marino, art. 1 i 3; Capitaines régents de Saint-Marin, 2005, Digithèque MJP; wydanie z archiwum. [Tekst źródłowy](https://mjp.univ-perp.fr/constit/sm2005cr.htm) · Kopia tekstu.
 
-## Osiem wzorców, które nie są rekomendowane
+## Osiem wzorców z wysokim ryzykiem nadużycia
 
 ### N01. Ustawy wyłączające podstawowe prawa decyzją większości
 
 **Waga ryzyka: critical.** Wyjątek może stać się zwykłym sposobem obchodzenia kontroli praw. Kanadyjska klauzula dotyczy określonych praw i ma czasowy charakter; nie należy przedstawiać jej jako swobodnego uchylania całej konstytucji.
 
-**Zamiast tego:** Stosować test proporcjonalności i kontrolowane stany nadzwyczajne zamiast politycznej zgody na naruszenie prawa.
+**Wariant o mniejszym ryzyku:** Stosować test proporcjonalności i kontrolowane stany nadzwyczajne zamiast politycznej zgody na naruszenie prawa.
 
 Inspiracje ostrzegawcze: A044, A087.
 
@@ -618,7 +620,7 @@ Inspiracje ostrzegawcze: A044, A087.
 
 **Waga ryzyka: critical.** Usuwa przewidywalną, pokojową zmianę przywódcy i otwiera drogę do personalizacji państwa.
 
-**Zamiast tego:** Zachować limity, policzyć wcześniejsze kadencje i ustanowić neutralne przepisy przejściowe.
+**Wariant o mniejszym ryzyku:** Zachować limity, policzyć wcześniejsze kadencje i ustanowić neutralne przepisy przejściowe.
 
 Inspiracje ostrzegawcze: A089, A112, A126, A127.
 
@@ -626,7 +628,7 @@ Inspiracje ostrzegawcze: A089, A112, A126, A127.
 
 **Waga ryzyka: critical.** Sprawność okupiona likwidacją odpowiedzialności utrudnia naprawienie błędu władzy. Niemiecki przykład z 1933 r. jest ostrzeżeniem historycznym.
 
-**Zamiast tego:** Dopuszczać tylko wąskie, czasowe uprawnienia kryzysowe z realną kontrolą i możliwością zaskarżenia.
+**Wariant o mniejszym ryzyku:** Dopuszczać tylko wąskie, czasowe uprawnienia kryzysowe z realną kontrolą i możliwością zaskarżenia.
 
 Inspiracje ostrzegawcze: A022, A023, A095.
 
@@ -634,7 +636,7 @@ Inspiracje ostrzegawcze: A022, A023, A095.
 
 **Waga ryzyka: critical.** Gwarantowane mandaty i blokowanie zmian przez wojskowych ograniczają równą reprezentację i cywilną kontrolę.
 
-**Zamiast tego:** Zachować art. 26 ust. 2 obecnej Konstytucji: neutralność polityczną i demokratyczną kontrolę sił zbrojnych.
+**Wariant o mniejszym ryzyku:** Zachować art. 26 ust. 2 obecnej Konstytucji: neutralność polityczną i demokratyczną kontrolę sił zbrojnych.
 
 Inspiracje ostrzegawcze: A028, A029, A030.
 
@@ -642,7 +644,7 @@ Inspiracje ostrzegawcze: A028, A029, A030.
 
 **Waga ryzyka: critical.** Przeniesienie takich kryteriów prowadziłoby do wykluczenia ludzi ze względu na ich cechy i przekonania. Historyczny kontekst Haiti nie jest wzorem dla współczesnej Polski.
 
-**Zamiast tego:** Chronić równość, wolność sumienia i obywatelstwo bez takich kategorii wykluczających.
+**Wariant o mniejszym ryzyku:** Chronić równość, wolność sumienia i obywatelstwo bez takich kategorii wykluczających.
 
 Inspiracje ostrzegawcze: A017, A021, A018.
 
@@ -650,7 +652,7 @@ Inspiracje ostrzegawcze: A017, A021, A018.
 
 **Waga ryzyka: major.** Demokracja bezpośrednia wymaga informacji, zasad finansowania i kontroli. Nadmierny próg może premiować bojkot, a brak zabezpieczeń narażać mniejszości.
 
-**Zamiast tego:** Wyznaczyć zakres, kontrolę pytania i skutki wyniku; przetestować polskie progi zamiast kopiować je z zagranicy.
+**Wariant o mniejszym ryzyku:** Wyznaczyć zakres, kontrolę pytania i skutki wyniku; przetestować polskie progi zamiast kopiować je z zagranicy.
 
 Inspiracje ostrzegawcze: A066, A067, A084.
 
@@ -658,7 +660,7 @@ Inspiracje ostrzegawcze: A066, A067, A084.
 
 **Waga ryzyka: major.** Sztywny wskaźnik lasów, długu lub waloryzacji nie zastąpi oceny warunków. Deklaracja braku podatków w tekście KRLD nie jest dowodem braku faktycznych obciążeń.
 
-**Zamiast tego:** Wyznaczyć cel, zakres kontroli, jawne koszty i legalną reakcję na kryzys. Parametry poprzedzić symulacją.
+**Wariant o mniejszym ryzyku:** Wyznaczyć cel, zakres kontroli, jawne koszty i legalną reakcję na kryzys. Parametry poprzedzić symulacją.
 
 Inspiracje ostrzegawcze: A002, A038, A105, A128.
 
@@ -666,7 +668,7 @@ Inspiracje ostrzegawcze: A002, A038, A105, A128.
 
 **Waga ryzyka: critical.** Rozwiązania Kostaryki, Japonii i Panamy mają różne teksty i otoczenie bezpieczeństwa. Samo powołanie się na nie nie uzasadnia likwidacji polskich zdolności obronnych.
 
-**Zamiast tego:** Projektować obronę wraz z cywilną kontrolą, prawami obywateli i zobowiązaniami sojuszniczymi.
+**Wariant o mniejszym ryzyku:** Projektować obronę wraz z cywilną kontrolą, prawami obywateli i zobowiązaniami sojuszniczymi.
 
 Inspiracje ostrzegawcze: A013, A014, A106.
 
