@@ -9,7 +9,7 @@
   try { stored = JSON.parse(localStorage.getItem(storageKey) || '[]'); } catch { /* Storage is optional. */ }
   const selected = new Set((Array.isArray(stored) ? stored : []).filter(id => ids.has(id)).slice(0, 3));
   const normalize = text => String(text).toLocaleLowerCase('pl').replace(/ł/g, 'l').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-  const fields = ['domain', 'verdict', 'change', 'level'];
+  const fields = ['domain', 'change', 'level'];
   const searchText = new Map(items.map(item => [item.id, normalize(JSON.stringify(item))]));
   const count = document.querySelector('#count');
   const compareStatus = document.querySelector('#compare-status');
@@ -80,7 +80,7 @@
     head.append(heading);
     table.append(head);
     const body = document.createElement('tbody');
-    const rows = [['verdict', 'Ocena'], ['change', 'Co zmienia'], ['level', 'Droga wdrożenia'], ['poland', 'W Polsce dziś'], ['draft', 'Szkic AI'], ['benefit', 'Możliwa korzyść'], ['risk', 'Ryzyko'], ['safeguards', 'Zabezpieczenia'], ['implementation', 'Wdrożenie']];
+    const rows = [['change', 'Co zmienia'], ['level', 'Droga wdrożenia'], ['poland', 'W Polsce dziś'], ['draft', 'Szkic AI'], ['benefit', 'Możliwa korzyść'], ['risk', 'Ryzyko'], ['safeguards', 'Zabezpieczenia'], ['implementation', 'Wdrożenie']];
     rows.forEach(([field, title]) => {
       const row = document.createElement('tr');
       const th = cell('th', title);
