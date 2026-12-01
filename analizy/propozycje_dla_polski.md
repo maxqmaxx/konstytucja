@@ -14,7 +14,7 @@ Opracowanie porównawcze, 2026-11-01. Wersja robocza do debaty publicznej.
 
 ## Założenia i granice
 
-Założenie: demokratyczne, pluralistyczne państwo z ochroną praw, pokojową zmianą władzy i zdolnością obrony. Polska pozostaje państwem jednolitym; wariant relacji prezydenta z rządem zostaje do debaty. Oceny wygenerował model AI, a korzyści są hipotezami mechanizmów, nie dowiedzionymi skutkami transplantacji prawa.
+Założenie: demokratyczne, pluralistyczne państwo z ochroną praw, pokojową zmianą władzy i zdolnością obrony. Polska pozostaje państwem jednolitym; wariant relacji prezydenta z rządem zostaje do debaty. Korzyści są hipotezami mechanizmów, nie dowiedzionymi skutkami transplantacji prawa.
 
 Stan polskiego tekstu porównano z [metryką ELI](https://eli.gov.pl/eli/DU/1997/483/ogl) i [tekstem ujednoliconym](https://eli.gov.pl/api/acts/DU/1997/483/text/U/D19970483Lj.pdf), pobranymi 2026-11-01. Opracowanie PDF jest datowane 2015-01-07; aktualna metryka wskazuje zmiany z 2006 i 2009 r. Nie mylić daty aktualizacji metryki z nowelizacją. Kopia lokalna.
 
@@ -34,7 +34,7 @@ Stan polskiego tekstu porównano z [metryką ELI](https://eli.gov.pl/eli/DU/1997
 <a id="p01"></a>
 ### P01. Wąski rdzeń konstytucji odporny na demontaż
 
-Ustrój i kontrola władzy · Do debaty · Nowa wyraźna gwarancja · Konstytucja + wykonanie ustawowe
+Ustrój i kontrola władzy · Nowa wyraźna gwarancja · Konstytucja + wykonanie ustawowe
 
 **W Polsce dziś:** Art. 235 przewiduje trudniejszy tryb zmiany części rozdziałów, lecz nie zawiera wyraźnej klauzuli wieczystej na wzór niemiecki.
 
@@ -58,7 +58,7 @@ Podstawa: art. 2, art. 10, art. 30, art. 32, art. 235.
 <a id="p02"></a>
 ### P02. Proporcjonalność i godność jako wiążące reguły
 
-Prawa i usługi · Zachować · Już jest w Konstytucji RP · Konstytucja + wykonanie ustawowe
+Prawa i usługi · Już jest w Konstytucji RP · Konstytucja + wykonanie ustawowe
 
 **W Polsce dziś:** Godność, bezpośrednie stosowanie Konstytucji, konieczność ograniczeń i zakaz naruszania istoty praw już wynikają z art. 8, 30 i 31 ust. 3.
 
@@ -82,7 +82,7 @@ Podstawa: art. 8, art. 30, art. 31, art. 45, art. 77.
 <a id="p03"></a>
 ### P03. Szybka ochrona przed nieodwracalnym naruszeniem praw
 
-Prawa i usługi · Rekomendowane · Wzmocnienie obecnych zasad · Konstytucja + wykonanie ustawowe
+Prawa i usługi · Wzmocnienie obecnych zasad · Konstytucja + wykonanie ustawowe
 
 **W Polsce dziś:** Art. 79 dotyczy kontroli normy będącej podstawą ostatecznego rozstrzygnięcia. Polska ma także inne drogi sądowe; nie są one tym samym co proponowany pilny środek przeciw działaniu lub bezczynności.
 
@@ -105,7 +105,7 @@ Podstawa: art. 45, art. 77, art. 79.
 <a id="p04"></a>
 ### P04. Ochrona sądów i organów kontroli przed przejęciem
 
-Ustrój i kontrola władzy · Rekomendowane · Wzmocnienie obecnych zasad · Konstytucja + wykonanie ustawowe
+Ustrój i kontrola władzy · Wzmocnienie obecnych zasad · Konstytucja + wykonanie ustawowe
 
 **W Polsce dziś:** Niezależność sądów, nieusuwalność sędziów, ostateczność orzeczeń TK, NIK i RPO są już zapisane. Art. 194 przewiduje indywidualny wybór sędziów TK na dziewięć lat bez ponownego wyboru.
 
@@ -128,7 +128,7 @@ Podstawa: art. 173, art. 178, art. 180, art. 187, art. 190, art. 194, art. 202, 
 <a id="p05"></a>
 ### P05. Stan nadzwyczajny z automatycznym przeglądem
 
-Ustrój i kontrola władzy · Rekomendowane · Wzmocnienie obecnych zasad · Konstytucja + wykonanie ustawowe
+Ustrój i kontrola władzy · Wzmocnienie obecnych zasad · Konstytucja + wykonanie ustawowe
 
 **W Polsce dziś:** Rozdział XI już ogranicza stany nadzwyczajne, chroni wskazane prawa i zakazuje zmiany Konstytucji w ich czasie. Stan wyjątkowy ma odrębne limity w art. 230; propozycja nie zakłada ich usunięcia.
 
@@ -153,7 +153,7 @@ Podstawa: art. 228, art. 229, art. 230, art. 231, art. 232, art. 233, art. 234.
 <a id="p06"></a>
 ### P06. Limit kadencji bez wyjątków dla urzędującej osoby
 
-Ustrój i kontrola władzy · Rekomendowane · Wzmocnienie obecnych zasad · Konstytucja + wykonanie ustawowe
+Ustrój i kontrola władzy · Wzmocnienie obecnych zasad · Konstytucja + wykonanie ustawowe
 
 **W Polsce dziś:** Art. 127 ust. 2 już pozwala ponownie wybrać prezydenta tylko raz. Nowością byłaby wyraźna ochrona przed pominięciem odbytych kadencji w przepisach przejściowych.
 
@@ -178,7 +178,7 @@ Podstawa: art. 127, art. 235.
 <a id="p07"></a>
 ### P07. Stabilny rząd usuwany przez wybór następcy
 
-Ustrój i kontrola władzy · Zachować · Już jest w Konstytucji RP · Konstytucja + wykonanie ustawowe
+Ustrój i kontrola władzy · Już jest w Konstytucji RP · Konstytucja + wykonanie ustawowe
 
 **W Polsce dziś:** Konstruktywne wotum nieufności już obowiązuje na podstawie art. 158. Polska nie musi go dopiero przejmować od Niemiec.
 
@@ -201,7 +201,7 @@ Podstawa: art. 154, art. 155, art. 158.
 <a id="p08"></a>
 ### P08. Samorząd z pieniędzmi odpowiadającymi zadaniom
 
-Ustrój i kontrola władzy · Rekomendowane · Wzmocnienie obecnych zasad · Konstytucja + wykonanie ustawowe
+Ustrój i kontrola władzy · Wzmocnienie obecnych zasad · Konstytucja + wykonanie ustawowe
 
 **W Polsce dziś:** Domniemanie zadań samorządu, ochrona sądowa i dostosowanie dochodów do zadań są już w Konstytucji. Wzmocnienie dotyczy egzekwowania tych zasad.
 
@@ -226,7 +226,7 @@ Podstawa: art. 3, art. 15, art. 16, art. 163, art. 165, art. 167, art. 171.
 <a id="p09"></a>
 ### P09. Pełny obraz finansów zamiast samego limitu długu
 
-Zdolności i odporność państwa · Rekomendowane · Wzmocnienie obecnych zasad · Konstytucja + wykonanie ustawowe
+Zdolności i odporność państwa · Wzmocnienie obecnych zasad · Konstytucja + wykonanie ustawowe
 
 **W Polsce dziś:** Polska ma limit 3/5 PKB w art. 216 ust. 5, budżet państwa, kontrolę NIK i zakaz określonego finansowania deficytu w NBP. Sam nowy próg liczbowy nie zastąpi przejrzystości.
 
@@ -251,7 +251,7 @@ Podstawa: art. 61, art. 202, art. 216, art. 219, art. 220, art. 227.
 <a id="p10"></a>
 ### P10. Nauka i kompetencje jako długofalowe zadanie państwa
 
-Zdolności i odporność państwa · Rekomendowane · Wzmocnienie obecnych zasad · Konstytucja + wykonanie ustawowe
+Zdolności i odporność państwa · Wzmocnienie obecnych zasad · Konstytucja + wykonanie ustawowe
 
 **W Polsce dziś:** Art. 73 chroni wolność badań i ogłaszania ich wyników, a art. 70 edukację i autonomię szkół wyższych. Rozszerzenie dotyczy przewidywalnej polityki rozwoju zdolności.
 
@@ -276,7 +276,7 @@ Podstawa: art. 70, art. 73.
 <a id="p11"></a>
 ### P11. Zasoby strategiczne chronione jawnością i odpowiedzialnością
 
-Zdolności i odporność państwa · Do debaty · Nowa wyraźna gwarancja · Konstytucja + wykonanie ustawowe
+Zdolności i odporność państwa · Nowa wyraźna gwarancja · Konstytucja + wykonanie ustawowe
 
 **W Polsce dziś:** Konstytucja chroni własność, reguluje wywłaszczenie i zobowiązuje do ochrony środowiska. Nie ustanawia ogólnej wspólnej własności wszystkich zasobów naturalnych.
 
@@ -301,7 +301,7 @@ Podstawa: art. 5, art. 20, art. 21, art. 22, art. 64, art. 74, art. 216.
 <a id="p12"></a>
 ### P12. Raport o dobrostanie, który można sprawdzić
 
-Zdolności i odporność państwa · Rekomendowane · Wzmocnienie obecnych zasad · Najpierw ustawa i wykonanie
+Zdolności i odporność państwa · Wzmocnienie obecnych zasad · Najpierw ustawa i wykonanie
 
 **W Polsce dziś:** Konstytucja już zawiera obowiązki w obszarze zdrowia, edukacji, zabezpieczenia społecznego i środowiska. Osobny raport łączący ich wyniki może powstać ustawą.
 
@@ -325,7 +325,7 @@ Podstawa: art. 61, art. 67, art. 68, art. 70, art. 74.
 <a id="p13"></a>
 ### P13. Prawo do wyjaśnienia decyzji opartej na danych
 
-Prawa i usługi · Rekomendowane · Wzmocnienie obecnych zasad · Konstytucja + wykonanie ustawowe
+Prawa i usługi · Wzmocnienie obecnych zasad · Konstytucja + wykonanie ustawowe
 
 **W Polsce dziś:** Art. 51 już chroni dostęp do urzędowych danych o sobie, sprostowanie i usunięcie określonych informacji. Rozszerzenie dotyczy wyjaśnienia istotnych decyzji zautomatyzowanych, nie stworzenia prywatności od zera.
 
@@ -349,7 +349,7 @@ Podstawa: art. 47, art. 49, art. 51, art. 77.
 <a id="p14"></a>
 ### P14. Informacja potrzebna do obrony prawa także u prywatnego podmiotu
 
-Prawa i usługi · Do debaty · Wzmocnienie obecnych zasad · Konstytucja + wykonanie ustawowe
+Prawa i usługi · Wzmocnienie obecnych zasad · Konstytucja + wykonanie ustawowe
 
 **W Polsce dziś:** Art. 61 obejmuje władze i także inne podmioty w określonym związku z zadaniami publicznymi i majątkiem publicznym. Nie jest ogólnym prawem dostępu do każdej prywatnej informacji potrzebnej w sporze.
 
@@ -372,7 +372,7 @@ Podstawa: art. 31, art. 47, art. 51, art. 61, art. 76.
 <a id="p15"></a>
 ### P15. Egzekwowalna odpowiedzialność za środowisko i przyszłe pokolenia
 
-Zdolności i odporność państwa · Rekomendowane · Wzmocnienie obecnych zasad · Konstytucja + wykonanie ustawowe
+Zdolności i odporność państwa · Wzmocnienie obecnych zasad · Konstytucja + wykonanie ustawowe
 
 **W Polsce dziś:** Art. 74 już mówi o bezpieczeństwie ekologicznym współczesnego i przyszłych pokoleń. Art. 81 odsyła dochodzenie wskazanych praw, w tym art. 74, do granic określonych ustawą.
 
@@ -397,7 +397,7 @@ Podstawa: art. 5, art. 74, art. 81, art. 86.
 <a id="p16"></a>
 ### P16. Podstawowy dostęp do wody i sanitacji
 
-Prawa i usługi · Do debaty · Nowa wyraźna gwarancja · Konstytucja + wykonanie ustawowe
+Prawa i usługi · Nowa wyraźna gwarancja · Konstytucja + wykonanie ustawowe
 
 **W Polsce dziś:** Obecna Konstytucja chroni zdrowie i środowisko, ale nie nazywa osobno prawa do wody pitnej i sanitacji. Szczegółowy stan ustaw wymaga odrębnego przeglądu.
 
@@ -420,7 +420,7 @@ Podstawa: art. 31, art. 64, art. 68, art. 74, art. 81.
 <a id="p17"></a>
 ### P17. Prawa społeczne z obowiązkiem wykazania postępu
 
-Prawa i usługi · Do debaty · Wzmocnienie obecnych zasad · Konstytucja + wykonanie ustawowe
+Prawa i usługi · Wzmocnienie obecnych zasad · Konstytucja + wykonanie ustawowe
 
 **W Polsce dziś:** Konstytucja już przewiduje zabezpieczenie społeczne, ochronę zdrowia i politykę mieszkaniową. Zakres dochodzenia poszczególnych praw jest różny; art. 81 obejmuje m.in. art. 75, a nie wszystkie prawa społeczne.
 
@@ -444,7 +444,7 @@ Podstawa: art. 67, art. 68, art. 75, art. 77, art. 81.
 <a id="p18"></a>
 ### P18. Równość obejmująca neuroróżnorodność i autonomię
 
-Prawa i usługi · Do debaty · Wzmocnienie obecnych zasad · Najpierw ustawa i wykonanie
+Prawa i usługi · Wzmocnienie obecnych zasad · Najpierw ustawa i wykonanie
 
 **W Polsce dziś:** Godność, zakaz dyskryminacji, prywatność i pomoc osobom z niepełnosprawnościami są już chronione. Brak osobnego słowa neuroróżnorodność nie oznacza braku ochrony konstytucyjnej.
 
@@ -467,7 +467,7 @@ Podstawa: art. 30, art. 32, art. 47, art. 69, art. 70.
 <a id="p19"></a>
 ### P19. Obywatelska inicjatywa zmiany konstytucji
 
-Udział obywateli · Do debaty · Nowa wyraźna gwarancja · Konstytucja + wykonanie ustawowe
+Udział obywateli · Nowa wyraźna gwarancja · Konstytucja + wykonanie ustawowe
 
 **W Polsce dziś:** Obywatele mają inicjatywę ustawodawczą w art. 118 ust. 2. Art. 235 nie przyznaje im bezpośredniej inicjatywy zmiany Konstytucji.
 
@@ -490,7 +490,7 @@ Podstawa: art. 4, art. 118, art. 235.
 <a id="p20"></a>
 ### P20. Obywatelskie referendum kontrolujące ustawę
 
-Udział obywateli · Do debaty · Nowa wyraźna gwarancja · Konstytucja + wykonanie ustawowe
+Udział obywateli · Nowa wyraźna gwarancja · Konstytucja + wykonanie ustawowe
 
 **W Polsce dziś:** Art. 125 przewiduje referendum ogólnokrajowe zarządzane przez wskazane organy. Nie ustanawia samoczynnego prawa obywateli do poddania przyjętej ustawy pod referendum po zebraniu podpisów.
 
@@ -514,7 +514,7 @@ Podstawa: art. 4, art. 125, art. 235.
 <a id="p21"></a>
 ### P21. Uczestnictwo w budżecie z obowiązkiem odpowiedzi
 
-Udział obywateli · Rekomendowane · Wzmocnienie obecnych zasad · Najpierw ustawa i wykonanie
+Udział obywateli · Wzmocnienie obecnych zasad · Najpierw ustawa i wykonanie
 
 **W Polsce dziś:** Obecna Konstytucja daje prawo do informacji i petycji, reguluje też budżet i finanse samorządu. Szczegółową procedurę konsultacji można rozwinąć ustawowo.
 
@@ -537,7 +537,7 @@ Podstawa: art. 4, art. 61, art. 63, art. 167, art. 219.
 <a id="p22"></a>
 ### P22. Ciągłość państwa także podczas utraty infrastruktury
 
-Zdolności i odporność państwa · Rekomendowane · Wzmocnienie obecnych zasad · Najpierw ustawa i wykonanie
+Zdolności i odporność państwa · Wzmocnienie obecnych zasad · Najpierw ustawa i wykonanie
 
 **W Polsce dziś:** Ochrona państwa, ciągłości władzy i działania w kryzysie ma już podstawy konstytucyjne. Organizacja kopii rejestrów, łączności i zastępczych miejsc pracy jest przede wszystkim zadaniem ustawowym i wykonawczym.
 
@@ -560,7 +560,7 @@ Podstawa: art. 5, art. 26, art. 126, art. 146, art. 228, art. 234.
 <a id="p23"></a>
 ### P23. Dostęp do służby publicznej bez rodzinnych przywilejów
 
-Udział obywateli · Rekomendowane · Wzmocnienie obecnych zasad · Najpierw ustawa i wykonanie
+Udział obywateli · Wzmocnienie obecnych zasad · Najpierw ustawa i wykonanie
 
 **W Polsce dziś:** Art. 60 gwarantuje obywatelom korzystającym z pełni praw publicznych równy dostęp do służby publicznej. Art. 153 przewiduje zawodową i politycznie neutralną służbę cywilną w administracji rządowej.
 
@@ -583,7 +583,7 @@ Podstawa: art. 32, art. 60, art. 103, art. 107, art. 153.
 <a id="p24"></a>
 ### P24. Jasny podział kompetencji prezydenta i rządu
 
-Ustrój i kontrola władzy · Do debaty · Wzmocnienie obecnych zasad · Konstytucja + wykonanie ustawowe
+Ustrój i kontrola władzy · Wzmocnienie obecnych zasad · Konstytucja + wykonanie ustawowe
 
 **W Polsce dziś:** Art. 146 powierza politykę wewnętrzną i zagraniczną Radzie Ministrów; art. 133 ust. 3 wymaga współdziałania prezydenta z premierem i ministrem. Istnieje też tryb sporów kompetencyjnych w art. 189.
 
@@ -707,4 +707,4 @@ Ocena jakościowa. Prawdopodobieństwo dotyczy możliwości uruchomienia mechani
 
 ## Metoda
 
-Selekcję z istniejącego atlasu, oceny i szkice przygotował model AI (Claude, Anthropic); autor narzędzia ich nie redagował ani nie zatwierdzał. Dla każdej propozycji zapisano identyfikatory inspiracji, dokładne wydania, polskie przepisy porównawcze, szkic AI, mechanizm korzyści, ryzyko i zabezpieczenia. Budowa sprawdza sumy tekstów inspiracji oraz obecność wszystkich polskich artykułów. Nie jest to automatyczna analiza całego archiwum ani pełny projekt aktu prawnego. Kategorie i rekomendacje nie są rankingiem państw lub partii.
+Selekcję z istniejącego atlasu i szkice przygotował model AI (Claude, Anthropic); autor narzędzia ich nie redagował ani nie zatwierdzał. Dla każdej propozycji zapisano identyfikatory inspiracji, dokładne wydania, polskie przepisy porównawcze, szkic AI, mechanizm korzyści, ryzyko i zabezpieczenia. Budowa sprawdza sumy tekstów inspiracji oraz obecność wszystkich polskich artykułów. Nie jest to automatyczna analiza całego archiwum ani pełny projekt aktu prawnego. Kategorie nie są rankingiem państw lub partii.

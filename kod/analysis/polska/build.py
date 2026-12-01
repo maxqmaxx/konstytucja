@@ -22,7 +22,6 @@ ROOT = HERE.parents[1]
 ATLAS = HERE.parent / "zapisy.json"
 LABELS = {
     "domain": {"ustroj": "Ustrój i kontrola władzy", "potencjal": "Zdolności i odporność państwa", "prawa": "Prawa i usługi", "udzial": "Udział obywateli"},
-    "verdict": {"rekomendowane": "Rekomendowane", "debata": "Do debaty", "zachowac": "Zachować"},
     "change": {"jest": "Już jest w Konstytucji RP", "wzmocnienie": "Wzmocnienie obecnych zasad", "nowe": "Nowa wyraźna gwarancja"},
     "level": {"konstytucja": "Konstytucja + wykonanie ustawowe", "ustawa": "Najpierw ustawa i wykonanie"},
 }
@@ -95,7 +94,7 @@ def markdown():
         "- Prawo do wody, inicjatywa konstytucyjna obywateli i klauzula rdzenia wymagają osobnych decyzji politycznych oraz testów skutków.",
         "- Część propozycji można wdrożyć ustawą i wykonaniem obecnej Konstytucji; nowy tekst nie jest warunkiem każdej poprawy.", "",
         "## Założenia i granice", "",
-        "Założenie: demokratyczne, pluralistyczne państwo z ochroną praw, pokojową zmianą władzy i zdolnością obrony. Polska pozostaje państwem jednolitym; wariant relacji prezydenta z rządem zostaje do debaty. Oceny wygenerował model AI, a korzyści są hipotezami mechanizmów, nie dowiedzionymi skutkami transplantacji prawa.", "",
+        "Założenie: demokratyczne, pluralistyczne państwo z ochroną praw, pokojową zmianą władzy i zdolnością obrony. Polska pozostaje państwem jednolitym; wariant relacji prezydenta z rządem zostaje do debaty. Korzyści są hipotezami mechanizmów, nie dowiedzionymi skutkami transplantacji prawa.", "",
         f"Stan polskiego tekstu porównano z [metryką ELI]({PL_URL}) i [tekstem ujednoliconym]({PDF_URL}), pobranymi 2026-11-01. Opracowanie PDF jest datowane 2015-01-07; aktualna metryka wskazuje zmiany z 2006 i 2009 r. Nie mylić daty aktualizacji metryki z nowelizacją. [Kopia lokalna](sources/konstytucja-rp-ujednolicony.pdf).", "",
         "Źródła zagraniczne to wskazane wydania archiwalne, nie potwierdzenie ich dzisiejszego obowiązywania. Islandia 2011 i Chile 2022 są projektami. Nie wykonano przeglądu całego orzecznictwa, prawa zwykłego, kosztorysu ani kompletnej kontroli zobowiązań międzynarodowych.", "",
         "## Sześć punktów na początek", ""]
@@ -103,7 +102,7 @@ def markdown():
     lines += ["", "## Propozycje", ""]
     for p in PROPOSALS:
         lines += [f'<a id="{p["id"].lower()}"></a>', f"### {p['id']}. {p['title']}", "",
-            " · ".join(LABELS[name][p[name]] for name in ("domain", "verdict", "change", "level")), "",
+            " · ".join(LABELS[name][p[name]] for name in ("domain", "change", "level")), "",
             f"**W Polsce dziś:** {p['poland']}", "",
             "Podstawa: " + ", ".join(f"[art. {n}](sources/konstytucja-rp.html#art-{n})" for n in p["polish_articles"]) + ".", "",
             f"**Szkic wygenerowany przez AI:** {p['draft']}", "", f"**Możliwa korzyść:** {p['benefit']}", "",
@@ -142,7 +141,7 @@ def markdown():
         "6. W ramach obecnego porządku punktem odniesienia dla zmiany jest art. 235. Nie zakładać, że zwykłe referendum z art. 125 samo zastępuje ten tryb; całościowe zastąpienie Konstytucji wymaga osobnej analizy trybu i legitymizacji.", "",
         f"[Konstytucja RP, metryka]({PL_URL}) · [TUE, źródło zobowiązań europejskich]({EU_URL}) · [Interaktywny widok](index.html) · [Dane JSON](propozycje.json) · [CSV](propozycje.csv)", "",
         "## Metoda", "",
-        "Selekcję z istniejącego atlasu, oceny i szkice przygotował model AI (Claude, Anthropic); autor narzędzia ich nie redagował ani nie zatwierdzał. Dla każdej propozycji zapisano identyfikatory inspiracji, dokładne wydania, polskie przepisy porównawcze, szkic AI, mechanizm korzyści, ryzyko i zabezpieczenia. Budowa sprawdza sumy tekstów inspiracji oraz obecność wszystkich polskich artykułów. Nie jest to automatyczna analiza całego archiwum ani pełny projekt aktu prawnego. Kategorie i rekomendacje nie są rankingiem państw lub partii.", ""]
+        "Selekcję z istniejącego atlasu i szkice przygotował model AI (Claude, Anthropic); autor narzędzia ich nie redagował ani nie zatwierdzał. Dla każdej propozycji zapisano identyfikatory inspiracji, dokładne wydania, polskie przepisy porównawcze, szkic AI, mechanizm korzyści, ryzyko i zabezpieczenia. Budowa sprawdza sumy tekstów inspiracji oraz obecność wszystkich polskich artykułów. Nie jest to automatyczna analiza całego archiwum ani pełny projekt aktu prawnego. Kategorie nie są rankingiem państw lub partii.", ""]
     (HERE / "POLSKA.md").write_text("\n".join(lines))
 
 
@@ -150,7 +149,7 @@ def html_view():
     evidence, topic_labels, review, prevalence = world.load()
     cards = []
     for p in PROPOSALS:
-        badges = "".join(f'<span class="badge {p[name]}">{escape(LABELS[name][p[name]])}</span>' for name in ("verdict", "change", "level"))
+        badges = "".join(f'<span class="badge {p[name]}">{escape(LABELS[name][p[name]])}</span>' for name in ("change", "level"))
         sources = "".join(f"<li>{source_links(s)}</li>" for s in p["sources"])
         meta = escape(json.dumps({"id": f"propozycja-{p['id']}", "type": "propozycja", "title": f"{p['id']}: {p['title']}", "anchor": p['id'].lower(),
                                   "cite": f"Konstytucje świata, Dla Polski, propozycja {p['id']} (propozycja wygenerowana przez AI, 2026-11-01)"}, ensure_ascii=False))
@@ -168,7 +167,7 @@ def html_view():
     replacements = {"@@WORLD@@": world.overview(topic_labels, review, prevalence), "@@CARDS@@": "\n".join(cards), "@@AVOID@@": negative, "@@STARTER@@": starter, "@@DATA@@": embedded,
                     "@@COUNT@@": str(len(PROPOSALS)), "@@NEW@@": str(sum(p["change"] == "nowe" for p in PROPOSALS)),
                     "@@STATUTE@@": str(sum(p["level"] == "ustawa" for p in PROPOSALS))}
-    for name in ("domain", "verdict", "change", "level"):
+    for name in ("domain", "change", "level"):
         replacements[f"@@{name.upper()}@@"] = "".join(f'<option value="{key}">{escape(value)}</option>' for key, value in LABELS[name].items())
     for token, value in replacements.items():
         page = page.replace(token, value)
@@ -185,7 +184,7 @@ def main():
               "polish_source": {"url": PL_URL, "pdf_url": PDF_URL, "pdf_sha256": digest(HERE / "sources/konstytucja-rp-ujednolicony.pdf")},
               "proposals": PROPOSALS, "avoid": AVOID}
     (HERE / "propozycje.json").write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n")
-    fields = ["id", "title", "domain", "verdict", "change", "level", "poland", "draft", "benefit", "risk", "safeguards", "implementation", "polish_articles", "inspirations", "source_urls"]
+    fields = ["id", "title", "domain", "change", "level", "poland", "draft", "benefit", "risk", "safeguards", "implementation", "polish_articles", "inspirations", "source_urls"]
     with (HERE / "propozycje.csv").open("w", encoding="utf-8-sig", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=fields)
         writer.writeheader()
@@ -199,7 +198,7 @@ def main():
             writer.writerow(row)
     result = {"generated_at": datetime.now(timezone.utc).isoformat(), "proposals": len(PROPOSALS), "avoid": len(AVOID),
               "starter": sum(p["starter"] for p in PROPOSALS), "inspirations": len(used),
-              "verdicts": dict(Counter(p["verdict"] for p in PROPOSALS)), "levels": dict(Counter(p["level"] for p in PROPOSALS)),
+              "levels": dict(Counter(p["level"] for p in PROPOSALS)),
               "changes": dict(Counter(p["change"] for p in PROPOSALS)), "source_hashes_verified": True,
               "complete_legal_review": False, "foreign_current_validity_verified": False,
               "inputs": {name: digest(HERE / name) for name in ("editorial.py", "build.py", "template.html", "style.css", "app.js", "sources/eli-metadata.json", "sources/konstytucja-rp-ujednolicony.pdf")}}

@@ -8,11 +8,6 @@
    "prawa": "Prawa i usługi",
    "udzial": "Udział obywateli"
   },
-  "verdict": {
-   "rekomendowane": "Rekomendowane",
-   "debata": "Do debaty",
-   "zachowac": "Zachować"
-  },
   "change": {
    "jest": "Już jest w Konstytucji RP",
    "wzmocnienie": "Wzmocnienie obecnych zasad",
@@ -33,7 +28,6 @@
    "id": "P01",
    "title": "Wąski rdzeń konstytucji odporny na demontaż",
    "domain": "ustroj",
-   "verdict": "debata",
    "change": "nowe",
    "level": "konstytucja",
    "inspirations": [
@@ -142,7 +136,6 @@
    "id": "P02",
    "title": "Proporcjonalność i godność jako wiążące reguły",
    "domain": "prawa",
-   "verdict": "zachowac",
    "change": "jest",
    "level": "konstytucja",
    "inspirations": [
@@ -250,7 +243,6 @@
    "id": "P03",
    "title": "Szybka ochrona przed nieodwracalnym naruszeniem praw",
    "domain": "prawa",
-   "verdict": "rekomendowane",
    "change": "wzmocnienie",
    "level": "konstytucja",
    "inspirations": [
@@ -316,7 +308,6 @@
    "id": "P04",
    "title": "Ochrona sądów i organów kontroli przed przejęciem",
    "domain": "ustroj",
-   "verdict": "rekomendowane",
    "change": "wzmocnienie",
    "level": "konstytucja",
    "inspirations": [
@@ -386,7 +377,6 @@
    "id": "P05",
    "title": "Stan nadzwyczajny z automatycznym przeglądem",
    "domain": "ustroj",
-   "verdict": "rekomendowane",
    "change": "wzmocnienie",
    "level": "konstytucja",
    "inspirations": [
@@ -534,7 +524,6 @@
    "id": "P06",
    "title": "Limit kadencji bez wyjątków dla urzędującej osoby",
    "domain": "ustroj",
-   "verdict": "rekomendowane",
    "change": "wzmocnienie",
    "level": "konstytucja",
    "inspirations": [
@@ -677,7 +666,6 @@
    "id": "P07",
    "title": "Stabilny rząd usuwany przez wybór następcy",
    "domain": "ustroj",
-   "verdict": "zachowac",
    "change": "jest",
    "level": "konstytucja",
    "inspirations": [
@@ -743,7 +731,6 @@
    "id": "P08",
    "title": "Samorząd z pieniędzmi odpowiadającymi zadaniom",
    "domain": "ustroj",
-   "verdict": "rekomendowane",
    "change": "wzmocnienie",
    "level": "konstytucja",
    "inspirations": [
@@ -895,7 +882,6 @@
    "id": "P09",
    "title": "Pełny obraz finansów zamiast samego limitu długu",
    "domain": "potencjal",
-   "verdict": "rekomendowane",
    "change": "wzmocnienie",
    "level": "konstytucja",
    "inspirations": [
@@ -1046,7 +1032,6 @@
    "id": "P10",
    "title": "Nauka i kompetencje jako długofalowe zadanie państwa",
    "domain": "potencjal",
-   "verdict": "rekomendowane",
    "change": "wzmocnienie",
    "level": "konstytucja",
    "inspirations": [
@@ -1192,7 +1177,6 @@
    "id": "P11",
    "title": "Zasoby strategiczne chronione jawnością i odpowiedzialnością",
    "domain": "potencjal",
-   "verdict": "debata",
    "change": "nowe",
    "level": "konstytucja",
    "inspirations": [
@@ -1345,7 +1329,6 @@
    "id": "P12",
    "title": "Raport o dobrostanie, który można sprawdzić",
    "domain": "potencjal",
-   "verdict": "rekomendowane",
    "change": "wzmocnienie",
    "level": "ustawa",
    "inspirations": [
@@ -1454,7 +1437,6 @@
    "id": "P13",
    "title": "Prawo do wyjaśnienia decyzji opartej na danych",
    "domain": "prawa",
-   "verdict": "rekomendowane",
    "change": "wzmocnienie",
    "level": "konstytucja",
    "inspirations": [
@@ -1561,7 +1543,6 @@
    "id": "P14",
    "title": "Informacja potrzebna do obrony prawa także u prywatnego podmiotu",
    "domain": "prawa",
-   "verdict": "debata",
    "change": "wzmocnienie",
    "level": "konstytucja",
    "inspirations": [
@@ -1628,7 +1609,6 @@
    "id": "P15",
    "title": "Egzekwowalna odpowiedzialność za środowisko i przyszłe pokolenia",
    "domain": "potencjal",
-   "verdict": "rekomendowane",
    "change": "wzmocnienie",
    "level": "konstytucja",
    "inspirations": [
@@ -1778,7 +1758,6 @@
    "id": "P16",
    "title": "Podstawowy dostęp do wody i sanitacji",
    "domain": "prawa",
-   "verdict": "debata",
    "change": "nowe",
    "level": "konstytucja",
    "inspirations": [
@@ -1846,7 +1825,6 @@
    "id": "P17",
    "title": "Prawa społeczne z obowiązkiem wykazania postępu",
    "domain": "prawa",
-   "verdict": "debata",
    "change": "wzmocnienie",
    "level": "konstytucja",
    "inspirations": [
@@ -1955,7 +1933,6 @@
    "id": "P18",
    "title": "Równość obejmująca neuroróżnorodność i autonomię",
    "domain": "prawa",
-   "verdict": "debata",
    "change": "wzmocnienie",
    "level": "ustawa",
    "inspirations": [
@@ -2022,7 +1999,6 @@
    "id": "P19",
    "title": "Obywatelska inicjatywa zmiany konstytucji",
    "domain": "udzial",
-   "verdict": "debata",
    "change": "nowe",
    "level": "konstytucja",
    "inspirations": [
@@ -2087,7 +2063,6 @@
    "id": "P20",
    "title": "Obywatelskie referendum kontrolujące ustawę",
    "domain": "udzial",
-   "verdict": "debata",
    "change": "nowe",
    "level": "konstytucja",
    "inspirations": [
@@ -2193,7 +2168,6 @@
    "id": "P21",
    "title": "Uczestnictwo w budżecie z obowiązkiem odpowiedzi",
    "domain": "udzial",
-   "verdict": "rekomendowane",
    "change": "wzmocnienie",
    "level": "ustawa",
    "inspirations": [
@@ -2260,7 +2234,6 @@
    "id": "P22",
    "title": "Ciągłość państwa także podczas utraty infrastruktury",
    "domain": "potencjal",
-   "verdict": "rekomendowane",
    "change": "wzmocnienie",
    "level": "ustawa",
    "inspirations": [
@@ -2329,7 +2302,6 @@
    "id": "P23",
    "title": "Dostęp do służby publicznej bez rodzinnych przywilejów",
    "domain": "udzial",
-   "verdict": "rekomendowane",
    "change": "wzmocnienie",
    "level": "ustawa",
    "inspirations": [
@@ -2397,7 +2369,6 @@
    "id": "P24",
    "title": "Jasny podział kompetencji prezydenta i rządu",
    "domain": "ustroj",
-   "verdict": "debata",
    "change": "wzmocnienie",
    "level": "konstytucja",
    "inspirations": [

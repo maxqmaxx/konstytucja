@@ -3,15 +3,15 @@
 PROPOSALS = []
 
 
-def add(number, title, domain, verdict, change, level, sources, articles,
+def add(number, title, domain, change, level, sources, articles,
         poland, draft, benefit, risk, safeguards, implementation, *, starter=False):
     PROPOSALS.append(dict(id=f"P{number:02d}", title=title, domain=domain,
-        verdict=verdict, change=change, level=level, inspirations=sources.split(),
+        change=change, level=level, inspirations=sources.split(),
         polish_articles=articles, poland=poland, draft=draft, benefit=benefit,
         risk=risk, safeguards=safeguards, implementation=implementation, starter=starter))
 
 
-add(1, "Wąski rdzeń konstytucji odporny na demontaż", "ustroj", "debata", "nowe", "konstytucja",
+add(1, "Wąski rdzeń konstytucji odporny na demontaż", "ustroj", "nowe", "konstytucja",
     "A035 A034", [2, 10, 30, 32, 235],
     "Art. 235 przewiduje trudniejszy tryb zmiany części rozdziałów, lecz nie zawiera wyraźnej klauzuli wieczystej na wzór niemiecki.",
     "Zmiana Konstytucji nie może znosić godności i równości ludzi, wolnych i okresowych wyborów ani niezależnej sądowej ochrony praw. Ograniczenie to wiąże także zmianę przepisów o zmianie Konstytucji.",
@@ -20,7 +20,7 @@ add(1, "Wąski rdzeń konstytucji odporny na demontaż", "ustroj", "debata", "no
     "Zamknąć katalog do podstawowych praw i pokojowej zmiany władzy. Nie utrwalać partii, modelu podatków, religii ani konkretnej struktury urzędów. Kontrola musi być niezależna i publicznie uzasadniana.",
     "To wybór ustrojowy wymagający szerokiej zgody, a nie techniczna korekta. Niemiecki katalog chroni także federalizm; dla Polski propozycja zakłada własny, węższy katalog.")
 
-add(2, "Proporcjonalność i godność jako wiążące reguły", "prawa", "zachowac", "jest", "konstytucja",
+add(2, "Proporcjonalność i godność jako wiążące reguły", "prawa", "jest", "konstytucja",
     "A051 A120", [8, 30, 31, 45, 77],
     "Godność, bezpośrednie stosowanie Konstytucji, konieczność ograniczeń i zakaz naruszania istoty praw już wynikają z art. 8, 30 i 31 ust. 3.",
     "Każde ograniczenie prawa wymaga wykazania legalnego celu, przydatności, konieczności oraz proporcji między korzyścią publiczną a ciężarem dla jednostki. Obowiązek uzasadnienia spoczywa na organie ograniczającym prawo.",
@@ -29,7 +29,7 @@ add(2, "Proporcjonalność i godność jako wiążące reguły", "prawa", "zacho
     "Zachować obecny poziom ochrony i rozróżnić zwykłe ograniczenia od stanów nadzwyczajnych. Publikować uzasadnienia i zapewnić skuteczne odwołanie.",
     "W znacznej mierze chodzi o wykonanie istniejącej zasady. Nowe sformułowanie byłoby doprecyzowaniem, nie importem nieznanego w Polsce prawa.")
 
-add(3, "Szybka ochrona przed nieodwracalnym naruszeniem praw", "prawa", "rekomendowane", "wzmocnienie", "konstytucja",
+add(3, "Szybka ochrona przed nieodwracalnym naruszeniem praw", "prawa", "wzmocnienie", "konstytucja",
     "A056", [45, 77, 79],
     "Art. 79 dotyczy kontroli normy będącej podstawą ostatecznego rozstrzygnięcia. Polska ma także inne drogi sądowe; nie są one tym samym co proponowany pilny środek przeciw działaniu lub bezczynności.",
     "Każdy, komu grozi nieodwracalne naruszenie konstytucyjnego prawa przez władzę publiczną, może żądać pilnej ochrony sądu. Sąd może udzielić ochrony tymczasowej, gdy zwykły środek nie zapewnia jej na czas.",
@@ -38,7 +38,7 @@ add(3, "Szybka ochrona przed nieodwracalnym naruszeniem praw", "prawa", "rekomen
     "Subsydiarność, test pilności, możliwość zabezpieczenia, filtr oczywiście bezzasadnych wniosków i kontrola instancyjna. Uregulować związek ze skargą do TK i istniejącymi zabezpieczeniami.",
     "Konstytucja gwarantuje środek; ustawy określają właściwość, terminy i obsadę. Kolumbijskie dziesięć dni jest inspiracją, nie automatycznie właściwym terminem dla każdej polskiej sprawy.", starter=True)
 
-add(4, "Ochrona sądów i organów kontroli przed przejęciem", "ustroj", "rekomendowane", "wzmocnienie", "konstytucja",
+add(4, "Ochrona sądów i organów kontroli przed przejęciem", "ustroj", "wzmocnienie", "konstytucja",
     "A052", [173, 178, 180, 187, 190, 194, 202, 208],
     "Niezależność sądów, nieusuwalność sędziów, ostateczność orzeczeń TK, NIK i RPO są już zapisane. Art. 194 przewiduje indywidualny wybór sędziów TK na dziewięć lat bez ponownego wyboru.",
     "Zmiana organizacji sądu lub organu kontroli nie może służyć przedterminowemu usunięciu jego prawidłowo powołanych członków. Konstytucja zapewnia jawny wybór, rozłożenie kadencji i terminowe obsadzanie wakatów oraz ogłaszanie orzeczeń.",
@@ -47,7 +47,7 @@ add(4, "Ochrona sądów i organów kontroli przed przejęciem", "ustroj", "rekom
     "Tryb zastępczy nie może przyznawać pełnej decyzji jednej stronie. Zapewnić ocenę prawidłowości powołania przez niezależny sąd, prawo do obrony i osobną regulację sytuacji przejściowej.",
     "RPA inspiruje niezależnością instytucji, nie całym proponowanym polskim sposobem nominacji. Szczegóły modelu i spory dotyczące obecnych nominacji wymagają odrębnej analizy prawnej.", starter=True)
 
-add(5, "Stan nadzwyczajny z automatycznym przeglądem", "ustroj", "rekomendowane", "wzmocnienie", "konstytucja",
+add(5, "Stan nadzwyczajny z automatycznym przeglądem", "ustroj", "wzmocnienie", "konstytucja",
     "A031 A094 A114", [228, 229, 230, 231, 232, 233, 234],
     "Rozdział XI już ogranicza stany nadzwyczajne, chroni wskazane prawa i zakazuje zmiany Konstytucji w ich czasie. Stan wyjątkowy ma odrębne limity w art. 230; propozycja nie zakłada ich usunięcia.",
     "Legalność wprowadzenia i dalszego trwania stanu nadzwyczajnego podlega obowiązkowej, szybkiej kontroli niezależnego sądu. Każde przedłużenie wymaga odrębnego uzasadnienia, a środki wygasają wraz z ustaniem przesłanek.",
@@ -56,7 +56,7 @@ add(5, "Stan nadzwyczajny z automatycznym przeglądem", "ustroj", "rekomendowane
     "Rozróżnić wojnę, stan wyjątkowy i klęskę; zachować katalog praw chronionych i zakaz zmian ustroju. Zapewnić sądowi dostęp do materiału niejawnego oraz ciągłość działania.",
     "Nie kopiować prezydenckich pełnomocnictw Francji. Przenieść ideę kontroli, a na tle Weimaru potraktować ryzyko zawieszania praw jako ostrzeżenie.", starter=True)
 
-add(6, "Limit kadencji bez wyjątków dla urzędującej osoby", "ustroj", "rekomendowane", "wzmocnienie", "konstytucja",
+add(6, "Limit kadencji bez wyjątków dla urzędującej osoby", "ustroj", "wzmocnienie", "konstytucja",
     "A078 A079 A112", [127, 235],
     "Art. 127 ust. 2 już pozwala ponownie wybrać prezydenta tylko raz. Nowością byłaby wyraźna ochrona przed pominięciem odbytych kadencji w przepisach przejściowych.",
     "Przy obliczaniu limitu sprawowania urzędu Prezydenta uwzględnia się także kadencje sprzed zmiany Konstytucji. Zmiana limitu nie może zwiększać uprawnień do ponownego wyboru osoby obecnie sprawującej urząd.",
@@ -65,7 +65,7 @@ add(6, "Limit kadencji bez wyjątków dla urzędującej osoby", "ustroj", "rekom
     "Wprost zdefiniować kadencję przerwaną, czasowe zastępstwo i wejście w życie. Zachować prawo do sądowej kontroli kwalifikacji wyborczej.",
     "Meksyk pokazuje bardzo restrykcyjny limit, Rosja i Rwanda w wybranych wydaniach pokazują ryzyko wyjątków. Propozycja nie obejmuje meksykańskiego zakazu każdej reelekcji.")
 
-add(7, "Stabilny rząd usuwany przez wybór następcy", "ustroj", "zachowac", "jest", "konstytucja",
+add(7, "Stabilny rząd usuwany przez wybór następcy", "ustroj", "jest", "konstytucja",
     "A037", [154, 155, 158],
     "Konstruktywne wotum nieufności już obowiązuje na podstawie art. 158. Polska nie musi go dopiero przejmować od Niemiec.",
     "Sejm może odwołać Radę Ministrów przez wybór nowego Prezesa Rady Ministrów większością ustawowej liczby posłów. Zmiana rządu następuje w procedurze zapewniającej ciągłość działania administracji.",
@@ -74,7 +74,7 @@ add(7, "Stabilny rząd usuwany przez wybór następcy", "ustroj", "zachowac", "j
     "Zachować kontrolę parlamentarną, jawne głosowania i istniejące ścieżki tworzenia rządu. Nie łączyć stabilności z wyłączeniem kontroli sądowej.",
     "To pozycja do zachowania w nowym tekście. Nie należy przedstawiać jej jako nowej odpowiedzi na polski brak instytucji.")
 
-add(8, "Samorząd z pieniędzmi odpowiadającymi zadaniom", "ustroj", "rekomendowane", "wzmocnienie", "konstytucja",
+add(8, "Samorząd z pieniędzmi odpowiadającymi zadaniom", "ustroj", "wzmocnienie", "konstytucja",
     "A041 A074 A009", [3, 15, 16, 163, 165, 167, 171],
     "Domniemanie zadań samorządu, ochrona sądowa i dostosowanie dochodów do zadań są już w Konstytucji. Wzmocnienie dotyczy egzekwowania tych zasad.",
     "Przekazanie lub zwiększenie obowiązkowych zadań samorządu wymaga jawnej oceny kosztów i zapewnienia odpowiednich dochodów. Samorząd może żądać sądowej kontroli naruszenia tej gwarancji w terminie umożliwiającym wykonanie zadania.",
@@ -83,7 +83,7 @@ add(8, "Samorząd z pieniędzmi odpowiadającymi zadaniom", "ustroj", "rekomendo
     "Zachować mechanizm wyrównawczy, kontrolę legalności i jednolity charakter państwa. Określić obowiązki awaryjne i rozliczenie kosztów.",
     "USA i Hiszpania służą porównaniu podziału kompetencji. Nie przenosić do Polski federalizmu ani prawa gmin do secesji z Liechtensteinu.")
 
-add(9, "Pełny obraz finansów zamiast samego limitu długu", "potencjal", "rekomendowane", "wzmocnienie", "konstytucja",
+add(9, "Pełny obraz finansów zamiast samego limitu długu", "potencjal", "wzmocnienie", "konstytucja",
     "A057 A061 A086", [61, 202, 216, 219, 220, 227],
     "Polska ma limit 3/5 PKB w art. 216 ust. 5, budżet państwa, kontrolę NIK i zakaz określonego finansowania deficytu w NBP. Sam nowy próg liczbowy nie zastąpi przejrzystości.",
     "Informacja o finansach państwa obejmuje wszystkie podmioty i fundusze kontrolowane przez władze publiczne, z rozróżnieniem ich zobowiązań i ryzyk. Żadna forma organizacyjna nie może wyłączać publicznych wydatków i gwarancji spod kontroli parlamentarnej i niezależnego audytu.",
@@ -92,7 +92,7 @@ add(9, "Pełny obraz finansów zamiast samego limitu długu", "potencjal", "reko
     "Oddzielić ujawnienie ryzyka od automatycznego zaliczania do długu. Uzgodnić definicje statystyczne, prawo UE, ochronę tajemnic i procedurę kryzysową; zachować niezależność NBP.",
     "Pierwszy krok można zrobić ustawowo: wspólny rejestr i sprawozdanie. Konstytucyjnie chronić zakres kontroli, bez kopiowania singapurskiego weta rezerw lub arbitralnego nowego procentu.", starter=True)
 
-add(10, "Nauka i kompetencje jako długofalowe zadanie państwa", "potencjal", "rekomendowane", "wzmocnienie", "konstytucja",
+add(10, "Nauka i kompetencje jako długofalowe zadanie państwa", "potencjal", "wzmocnienie", "konstytucja",
     "A058 A015 A040", [70, 73],
     "Art. 73 chroni wolność badań i ogłaszania ich wyników, a art. 70 edukację i autonomię szkół wyższych. Rozszerzenie dotyczy przewidywalnej polityki rozwoju zdolności.",
     "Państwo tworzy warunki trwałego rozwoju badań, umiejętności i wdrażania wiedzy, z poszanowaniem wolności nauki. Wieloletnie programy podlegają jawnej ocenie efektów i niezależnej ocenie merytorycznej.",
@@ -101,7 +101,7 @@ add(10, "Nauka i kompetencje jako długofalowe zadanie państwa", "potencjal", "
     "Nie narzucać doktryny ani wyników badań. Chronić konkursowość, różne dziedziny, badania podstawowe i możliwość publikacji niekorzystnych wyników.",
     "Nie wpisywać na tym etapie stałego procentu PKB. Korea inspiruje zadaniem rozwojowym, Indie postawą poznawczą, a USA ograniczoną ochroną wynalazczości; nie dowodzi to samo skuteczności danego państwa.", starter=True)
 
-add(11, "Zasoby strategiczne chronione jawnością i odpowiedzialnością", "potencjal", "debata", "nowe", "konstytucja",
+add(11, "Zasoby strategiczne chronione jawnością i odpowiedzialnością", "potencjal", "nowe", "konstytucja",
     "A068 A075 A077", [5, 20, 21, 22, 64, 74, 216],
     "Konstytucja chroni własność, reguluje wywłaszczenie i zobowiązuje do ochrony środowiska. Nie ustanawia ogólnej wspólnej własności wszystkich zasobów naturalnych.",
     "Zasoby naturalne należące do państwa służą dobru wspólnemu i podlegają gospodarowaniu uwzględniającemu przyszłe pokolenia. Istotne koncesje i ich warunki są jawne, czasowe i poddane niezależnej kontroli.",
@@ -110,7 +110,7 @@ add(11, "Zasoby strategiczne chronione jawnością i odpowiedzialnością", "pot
     "Zachować ochronę własności, odszkodowanie i sądową kontrolę. Oddzielić publiczną własność, reglamentację i zwykłe prywatne korzystanie; sprawdzić zobowiązania UE i umowy inwestycyjne.",
     "Inspiracja islandzka pochodzi z projektu z 2011 r. Propozycja dotyczy zasobów państwowych, a nie automatycznej nacjonalizacji gruntów, wód i przedsiębiorstw.")
 
-add(12, "Raport o dobrostanie, który można sprawdzić", "potencjal", "rekomendowane", "wzmocnienie", "ustawa",
+add(12, "Raport o dobrostanie, który można sprawdzić", "potencjal", "wzmocnienie", "ustawa",
     "A003 A057", [61, 67, 68, 70, 74],
     "Konstytucja już zawiera obowiązki w obszarze zdrowia, edukacji, zabezpieczenia społecznego i środowiska. Osobny raport łączący ich wyniki może powstać ustawą.",
     "Władze przedstawiają publiczną ocenę skutków swoich działań dla jakości życia, zdrowia, wiedzy, środowiska i trwałości finansów. Metody oraz dane tej oceny podlegają niezależnej weryfikacji.",
@@ -119,7 +119,7 @@ add(12, "Raport o dobrostanie, który można sprawdzić", "potencjal", "rekomend
     "Używać zestawu wskaźników, pokazywać rozkłady i niepewność, publikować metodę. Raport nie może ograniczać praw jednostki w imię zbiorowego szczęścia.",
     "Najpierw pilotaż ustawowy i niezależna statystyka. Nie jest rekomendowany rozbudowany konstytucyjny indeks szczęścia ani obowiązek bycia szczęśliwym.")
 
-add(13, "Prawo do wyjaśnienia decyzji opartej na danych", "prawa", "rekomendowane", "wzmocnienie", "konstytucja",
+add(13, "Prawo do wyjaśnienia decyzji opartej na danych", "prawa", "wzmocnienie", "konstytucja",
     "A055 A053", [47, 49, 51, 77],
     "Art. 51 już chroni dostęp do urzędowych danych o sobie, sprostowanie i usunięcie określonych informacji. Rozszerzenie dotyczy wyjaśnienia istotnych decyzji zautomatyzowanych, nie stworzenia prywatności od zera.",
     "Każdy ma prawo poznać istotne podstawy decyzji władzy publicznej dotyczącej jego praw, także gdy wykorzystano system automatyczny. Zapewnia się możliwość sprostowania danych oraz skutecznego zakwestionowania decyzji przed człowiekiem i sądem.",
@@ -128,7 +128,7 @@ add(13, "Prawo do wyjaśnienia decyzji opartej na danych", "prawa", "rekomendowa
     "Wyjaśnienie ma dotyczyć podstaw decyzji i wpływu danych; chronić dane innych osób oraz kontrolowaną tajemnicę. Odwołanie musi pozwalać zmienić rozstrzygnięcie, a nie tylko potwierdzić wynik systemu.",
     "Sformułowanie dotyczące automatyzacji jest adaptacją przygotowaną przez AI; nie jest treścią brazylijskiego habeas data. Przed legislacją uzgodnić je z RODO, regulacjami AI i istniejącymi procedurami.", starter=True)
 
-add(14, "Informacja potrzebna do obrony prawa także u prywatnego podmiotu", "prawa", "debata", "wzmocnienie", "konstytucja",
+add(14, "Informacja potrzebna do obrony prawa także u prywatnego podmiotu", "prawa", "wzmocnienie", "konstytucja",
     "A053", [31, 47, 51, 61, 76],
     "Art. 61 obejmuje władze i także inne podmioty w określonym związku z zadaniami publicznymi i majątkiem publicznym. Nie jest ogólnym prawem dostępu do każdej prywatnej informacji potrzebnej w sporze.",
     "Ustawa zapewnia dostęp do informacji pozostających u podmiotu prywatnego, gdy są one niezbędne do ochrony konkretnego prawa i nie można uzyskać ich łagodniejszym środkiem. Odmowa podlega kontroli niezależnego sądu.",
@@ -137,7 +137,7 @@ add(14, "Informacja potrzebna do obrony prawa także u prywatnego podmiotu", "pr
     "Wykazać konkretny interes, konieczność i proporcjonalność. Sąd może ograniczyć zakres ujawnienia, zarządzić anonimizację i zapewnić ochronę tajemnicy.",
     "Najpierw wskazać luki w obecnych postępowaniach i ustawach sektorowych. Konstytucja może gwarantować zasadę; katalog dokumentów i procedura należą do ustawy.")
 
-add(15, "Egzekwowalna odpowiedzialność za środowisko i przyszłe pokolenia", "potencjal", "rekomendowane", "wzmocnienie", "konstytucja",
+add(15, "Egzekwowalna odpowiedzialność za środowisko i przyszłe pokolenia", "potencjal", "wzmocnienie", "konstytucja",
     "A054 A001 A002", [5, 74, 81, 86],
     "Art. 74 już mówi o bezpieczeństwie ekologicznym współczesnego i przyszłych pokoleń. Art. 81 odsyła dochodzenie wskazanych praw, w tym art. 74, do granic określonych ustawą.",
     "Państwo zapobiega poważnym, nieodwracalnym szkodom środowiska oraz uzasadnia wpływ istotnych decyzji na przyszłe pokolenia. Ustawa zapewnia skuteczną kontrolę sądową i reprezentację interesu środowiska.",
@@ -146,7 +146,7 @@ add(15, "Egzekwowalna odpowiedzialność za środowisko i przyszłe pokolenia", 
     "Określić próg istotności, podstawy naukowe, proporcjonalność i odpowiedzialność sprawcy. Uzgodnić zakres art. 81 i finansowanie ochrony.",
     "Prawa natury z Ekwadoru są wariantem dalej idącym. Rekomendacja: najpierw ochrona proceduralna i możliwość dochodzenia naprawy, bez kopiowania bhutańskiego progu 60% lasów.")
 
-add(16, "Podstawowy dostęp do wody i sanitacji", "prawa", "debata", "nowe", "konstytucja",
+add(16, "Podstawowy dostęp do wody i sanitacji", "prawa", "nowe", "konstytucja",
     "A104", [31, 64, 68, 74, 81],
     "Obecna Konstytucja chroni zdrowie i środowisko, ale nie nazywa osobno prawa do wody pitnej i sanitacji. Szczegółowy stan ustaw wymaga odrębnego przeglądu.",
     "Każdemu zapewnia się dostęp do bezpiecznej wody i podstawowej sanitacji w zakresie koniecznym dla godnego życia. Władze ustalają warunki stopniowej realizacji oraz ochrony osób, które nie mogą ponieść podstawowych kosztów.",
@@ -155,7 +155,7 @@ add(16, "Podstawowy dostęp do wody i sanitacji", "prawa", "debata", "nowe", "ko
     "Rozróżnić podstawowe minimum i pozostałe zużycie; określić finansowanie, standard jakości i tryb awaryjny. Nie tworzyć automatycznego monopolu właścicielskiego.",
     "Z Urugwaju przejęty jest cel ochrony dostępu. Zastrzeżenie usług dla podmiotów państwowych jest osobną decyzją, której tu nie rekomendujemy.")
 
-add(17, "Prawa społeczne z obowiązkiem wykazania postępu", "prawa", "debata", "wzmocnienie", "konstytucja",
+add(17, "Prawa społeczne z obowiązkiem wykazania postępu", "prawa", "wzmocnienie", "konstytucja",
     "A050 A048", [67, 68, 75, 77, 81],
     "Konstytucja już przewiduje zabezpieczenie społeczne, ochronę zdrowia i politykę mieszkaniową. Zakres dochodzenia poszczególnych praw jest różny; art. 81 obejmuje m.in. art. 75, a nie wszystkie prawa społeczne.",
     "Władze podejmują rozsądne i mierzalne działania służące realizacji praw społecznych w granicach dostępnych zasobów. Poważne ograniczenie ochrony wymaga publicznego uzasadnienia i możliwości kontroli sądowej.",
@@ -164,7 +164,7 @@ add(17, "Prawa społeczne z obowiązkiem wykazania postępu", "prawa", "debata",
     "Określić standard kontroli, obowiązek pokazania zasobów i ochronę przed arbitralnością. Wymagać planu naprawy, pozostawiając władzom wybór zgodnych z prawami środków.",
     "RPA jest inspiracją testu rozsądnych działań. Nigeria pokazuje przeciwny biegun ograniczenia sądowego dochodzenia celów; wyłączenie całej ochrony socjalnej nie jest rekomendowane.")
 
-add(18, "Równość obejmująca neuroróżnorodność i autonomię", "prawa", "debata", "wzmocnienie", "ustawa",
+add(18, "Równość obejmująca neuroróżnorodność i autonomię", "prawa", "wzmocnienie", "ustawa",
     "A123", [30, 32, 47, 69, 70],
     "Godność, zakaz dyskryminacji, prywatność i pomoc osobom z niepełnosprawnościami są już chronione. Brak osobnego słowa neuroróżnorodność nie oznacza braku ochrony konstytucyjnej.",
     "Ochrona równości obejmuje różnorodność funkcjonowania poznawczego i komunikowania się. Władze zapewniają racjonalne dostosowania i wspierają autonomię z poszanowaniem indywidualnych potrzeb.",
@@ -173,7 +173,7 @@ add(18, "Równość obejmująca neuroróżnorodność i autonomię", "prawa", "d
     "Chronić zgodę, komunikację i zdolność do samodzielnych decyzji. Dostosowania powinny zależeć od rzeczywistej potrzeby, mieć procedurę odmowy i odwołania.",
     "Inspiracja pochodzi z projektu Chile z 2022 r., nie z uchwalonej konstytucji. Najpierw audyt i wykonanie ustawowe; konstytucyjny katalog nie powinien zastępować usług.")
 
-add(19, "Obywatelska inicjatywa zmiany konstytucji", "udzial", "debata", "nowe", "konstytucja",
+add(19, "Obywatelska inicjatywa zmiany konstytucji", "udzial", "nowe", "konstytucja",
     "A066", [4, 118, 235],
     "Obywatele mają inicjatywę ustawodawczą w art. 118 ust. 2. Art. 235 nie przyznaje im bezpośredniej inicjatywy zmiany Konstytucji.",
     "Określona w Konstytucji grupa obywateli może przedłożyć projekt jej zmiany. Projekt podlega publicznej kontroli dopuszczalności, debacie i temu samemu podwyższonemu trybowi uchwalenia co inne projekty.",
@@ -182,7 +182,7 @@ add(19, "Obywatelska inicjatywa zmiany konstytucji", "udzial", "debata", "nowe",
     "Jawne finansowanie, dostępny sposób zbierania podpisów, kontrola ich poprawności i jednolitość przedmiotu. Nie znosić ochrony praw ani traktować samych podpisów jako przyjęcia zmiany.",
     "Próg i terminy wymagają polskiej symulacji, nie prostego przeniesienia szwajcarskich liczb. Rozstrzygnąć relację z klauzulą rdzenia i referendum zatwierdzającym.")
 
-add(20, "Obywatelskie referendum kontrolujące ustawę", "udzial", "debata", "nowe", "konstytucja",
+add(20, "Obywatelskie referendum kontrolujące ustawę", "udzial", "nowe", "konstytucja",
     "A067 A069", [4, 125, 235],
     "Art. 125 przewiduje referendum ogólnokrajowe zarządzane przez wskazane organy. Nie ustanawia samoczynnego prawa obywateli do poddania przyjętej ustawy pod referendum po zebraniu podpisów.",
     "Obywatele mogą w określonym terminie zażądać referendum nad wskazaną ustawą. Warunki dopuszczalności i skutki wyniku określa Konstytucja, z zachowaniem sądowej ochrony praw i ciągłości podstawowych zadań państwa.",
@@ -191,7 +191,7 @@ add(20, "Obywatelskie referendum kontrolujące ustawę", "udzial", "debata", "no
     "Ustalić wyłączenia, termin, finansowanie kampanii, neutralną informację i kontrolę pytania. Nie dopuszczać prostego głosowania odbierającego mniejszościom podstawowe prawa.",
     "Wariant islandzki jest projektem. Szwajcarski mechanizm wymaga dopasowania do polskiej skali i ustroju; przeniesienie progów ani automatyczne zawieszanie każdej ustawy nie są rekomendowane.")
 
-add(21, "Uczestnictwo w budżecie z obowiązkiem odpowiedzi", "udzial", "rekomendowane", "wzmocnienie", "ustawa",
+add(21, "Uczestnictwo w budżecie z obowiązkiem odpowiedzi", "udzial", "wzmocnienie", "ustawa",
     "A057", [4, 61, 63, 167, 219],
     "Obecna Konstytucja daje prawo do informacji i petycji, reguluje też budżet i finanse samorządu. Szczegółową procedurę konsultacji można rozwinąć ustawowo.",
     "Przed przyjęciem istotnych planów finansowych władze udostępniają zrozumiałą informację i umożliwiają udział zainteresowanych. Po konsultacji publikują odpowiedź wyjaśniającą przyjęcie lub odrzucenie najważniejszych uwag.",
@@ -200,7 +200,7 @@ add(21, "Uczestnictwo w budżecie z obowiązkiem odpowiedzi", "udzial", "rekomen
     "Zapewnić dostępność, realistyczny czas i odpowiedź na argumenty. Rozróżnić konsultację, budżet obywatelski i decyzję parlamentu; kontrolować wyjątki niejawności.",
     "Rekomendacja: najpierw ustawowy standard konsultacji. Konstytucja może chronić ogólną zasadę jawności, bez przenoszenia całego budżetu do głosowań internetowych.")
 
-add(22, "Ciągłość państwa także podczas utraty infrastruktury", "potencjal", "rekomendowane", "wzmocnienie", "ustawa",
+add(22, "Ciągłość państwa także podczas utraty infrastruktury", "potencjal", "wzmocnienie", "ustawa",
     "A129", [5, 26, 126, 146, 228, 234],
     "Ochrona państwa, ciągłości władzy i działania w kryzysie ma już podstawy konstytucyjne. Organizacja kopii rejestrów, łączności i zastępczych miejsc pracy jest przede wszystkim zadaniem ustawowym i wykonawczym.",
     "Władze zapewniają ciągłość prawnej tożsamości państwa, ochronę rejestrów i możliwość wykonywania podstawowych usług w razie utraty infrastruktury. Środki awaryjne zachowują rozliczalność i kontrolę sądową.",
@@ -209,7 +209,7 @@ add(22, "Ciągłość państwa także podczas utraty infrastruktury", "potencjal
     "Wymagać testów, bezpieczeństwa kopii, minimalizacji danych i legalnej sukcesji. Nie utożsamiać ciągłości urzędów z bezterminowym utrzymaniem ich obecnej obsady.",
     "Tuvalu inspiruje myśleniem o trwałości państwa. Polski szkic nie odtwarza przepisu o zalaniu terytorium ani nie rozstrzyga uznania międzynarodowego.")
 
-add(23, "Dostęp do służby publicznej bez rodzinnych przywilejów", "udzial", "rekomendowane", "wzmocnienie", "ustawa",
+add(23, "Dostęp do służby publicznej bez rodzinnych przywilejów", "udzial", "wzmocnienie", "ustawa",
     "A125", [32, 60, 103, 107, 153],
     "Art. 60 gwarantuje obywatelom korzystającym z pełni praw publicznych równy dostęp do służby publicznej. Art. 153 przewiduje zawodową i politycznie neutralną służbę cywilną w administracji rządowej.",
     "Obsadzanie zawodowych stanowisk publicznych opiera się na jawnych kryteriach kompetencji i bezstronnej procedurze. Osoba decydująca o naborze ujawnia konflikt interesów i nie rozstrzyga o zatrudnieniu osoby bliskiej.",
@@ -218,7 +218,7 @@ add(23, "Dostęp do służby publicznej bez rodzinnych przywilejów", "udzial", 
     "Rozróżnić zawodową administrację i stanowiska pochodzące z wyboru. Stosować wyłączenie decydenta, kontrolę konkursu i odwołanie, zamiast dziedzicznej dyskwalifikacji.",
     "Filipiny są inspiracją problemu, nie gotowym polskim przepisem. Rekomendacja: wykonanie ustawowe, z odrębnym uregulowaniem stanowisk politycznych i zarządzania podmiotami publicznymi.")
 
-add(24, "Jasny podział kompetencji prezydenta i rządu", "ustroj", "debata", "wzmocnienie", "konstytucja",
+add(24, "Jasny podział kompetencji prezydenta i rządu", "ustroj", "wzmocnienie", "konstytucja",
     "A063 A119", [10, 126, 133, 144, 146, 189],
     "Art. 146 powierza politykę wewnętrzną i zagraniczną Radzie Ministrów; art. 133 ust. 3 wymaga współdziałania prezydenta z premierem i ministrem. Istnieje też tryb sporów kompetencyjnych w art. 189.",
     "W wariancie parlamentarnym Rada Ministrów prowadzi politykę państwa, a Prezydent wykonuje wyraźnie wskazane funkcje reprezentacyjne i gwarancyjne. Spór o kompetencję rozstrzyga niezależny organ w trybie zapewniającym ciągłość niezbędnych działań.",

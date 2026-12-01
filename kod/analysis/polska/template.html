@@ -17,8 +17,8 @@
   </div>
 </header>
 <main class="wrap">
-  <aside class="ai-notice" role="note" aria-label="Pochodzenie propozycji"><b>Propozycje wygenerowane przez AI</b><p>Wszystkie 24 propozycje, szkice przepisów, oceny („rekomendowane”, „do debaty”) i lista wzorców do odrzucenia zostały wygenerowane przez model językowy (Claude, Anthropic) na podstawie atlasu zapisów. <strong>Nie są propozycjami ani poglądami autora narzędzia</strong>, który ich nie redagował ani nie zatwierdzał. Traktuj je jako materiał do dyskusji i sprawdzaj w źródłach.</p></aside>
-  <section class="intro" aria-label="Założenia opracowania"><p><strong>Założenie: sprawne państwo, chronione prawa i pokojowa zmiana władzy.</strong> To wybór kierunków do debaty przygotowany przez AI, nie kompletny projekt nowej konstytucji. „Rekomendowane” oznacza ocenę modelu AI, a korzyści są hipotezami wymagającymi sprawdzenia.</p><p>Polska już ma wiele wartościowych gwarancji. Karty pokazują, co zachować, co wzmocnić i gdzie pojawia się nowy pomysł. Projekty Islandii i Chile są wyraźnie oznaczone w źródłach.</p></section>
+  <aside class="ai-notice" role="note" aria-label="Pochodzenie propozycji"><b>Propozycje wygenerowane przez AI</b><p>Wszystkie 24 propozycje, szkice przepisów i lista wzorców do odrzucenia zostały wygenerowane przez model językowy (Claude, Anthropic) na podstawie atlasu zapisów. <strong>Nie są propozycjami ani poglądami autora narzędzia</strong>, który ich nie redagował ani nie zatwierdzał. Traktuj je jako materiał do dyskusji i sprawdzaj w źródłach.</p></aside>
+  <section class="intro" aria-label="Założenia opracowania"><p><strong>Założenie: sprawne państwo, chronione prawa i pokojowa zmiana władzy.</strong> To wybór kierunków do debaty przygotowany przez AI, nie kompletny projekt nowej konstytucji. Korzyści są hipotezami wymagającymi sprawdzenia.</p><p>Polska już ma wiele wartościowych gwarancji. Karty pokazują, co zachować, co wzmocnić i gdzie pojawia się nowy pomysł. Projekty Islandii i Chile są wyraźnie oznaczone w źródłach.</p></section>
 
   <section class="start" aria-labelledby="start-title"><div class="section-title"><p class="eyebrow">Od czego zacząć</p><h2 id="start-title">Sześć propozycji do pierwszej rundy prac</h2><p>Ochrona przed błędem władzy i zdolność do wykonywania dobrych decyzji.</p></div><div class="starter-grid">@@STARTER@@</div></section>
   @@WORLD@@
@@ -29,13 +29,12 @@
   <form class="filters" id="filters" role="search">
     <label class="search">Szukaj w treści<input id="query" type="search" placeholder="np. dane, samorząd, kadencje" autocomplete="off"></label>
     <label>Obszar<select id="domain"><option value="">Wszystkie obszary</option>@@DOMAIN@@</select></label>
-    <label>Ocena<select id="verdict"><option value="">Wszystkie oceny</option>@@VERDICT@@</select></label>
     <label>Co zmienia<select id="change"><option value="">Wszystkie zmiany</option>@@CHANGE@@</select></label>
     <label>Droga wdrożenia<select id="level"><option value="">Wszystkie drogi</option>@@LEVEL@@</select></label>
     <label class="toggle"><input type="checkbox" id="starter"> Tylko sześć na początek</label><button type="reset" class="quiet" id="reset">Wyczyść filtry</button>
   </form>
   <div class="result-row"><span id="count" aria-live="polite">24 propozycje</span><div><button type="button" id="show-compare" class="quiet">Porównanie <span id="selection-count">0/3</span></button><button type="button" id="print" class="quiet">Drukuj / zapisz PDF</button></div></div>
-  <p class="legend"><b>Rekomendowane:</b> kierunek wart opracowania. <b>Do debaty:</b> istotny wybór wartości lub ustroju. <b>Zachować:</b> polska gwarancja już istnieje. Rekomendacja nie oznacza gotowości szkicu do uchwalenia.</p>
+  <p class="legend">Karty nie mają oceny ani kolejności ważności. Każda pokazuje wariant, jego ryzyko i warunki. Szkic nie jest gotowy do uchwalenia.</p>
   <p id="empty" hidden class="empty">Brak pasujących propozycji. Zmień filtry lub wyszukiwanie.</p>
   <div class="proposal-grid">@@CARDS@@</div></section>
 
