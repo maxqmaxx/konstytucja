@@ -30,14 +30,27 @@ KNOBS = [
     ("konstytucja", "Zmiana konstytucji", [("obecnie", "Sejm 2/3 i Senat (obecnie, art. 235)"), ("referendum", "Dodatkowo zawsze referendum"), ("3/5", "Sejm i Senat 3/5")]),
     ("lud", "Obywatelskie referendum ustaw", [("nie", "Brak (obecnie)"), ("tak", "Obywatele mogą poddać ustawę pod referendum (górna granica)")]),
 ]
-PRESETS = [("obecna", "Obecna konstytucja", {}),
-           ("P04", "P04: ochrona sądów przed przejęciem", {"tk": "2/3", "krs": "sedziowie"}),
-           ("P20", "P20: obywatelskie referendum ustaw", {"lud": "tak"}),
-           ("P24", "P24: wariant parlamentarny", {"weto": "brak", "egzekutywa": "rzad", "rozwiazanie": "na_wniosek"}),
-           ("prez", "Kierunek prezydencki", {"weto": "2/3", "premier": "prezydent", "odwolanie": "takze_prezydent", "egzekutywa": "razem"})]
+# (id, label, switches, group, note). Groups are shown in this order. Directions are listed alphabetically after the
+# current Constitution, so that no direction comes first. Country sets are approximations within these switches only.
+PRESET_GROUPS = [("kierunki", "Kierunki ustrojowe"), ("kraje", "Jak w innym kraju (przybliżenie)"), ("ai", "Przykłady z propozycji AI")]
+PRESETS = [("obecna", "Obecna konstytucja", {}, "kierunki", ""),
+           ("glowa", "Silniejsza głowa państwa", {"weto": "2/3", "premier": "prezydent", "odwolanie": "takze_prezydent", "egzekutywa": "razem"}, "kierunki",
+            "Prezydent wskazuje premiera i może go odwołać. Odrzucenie weta wymaga 2/3."),
+           ("parlament", "Silniejszy parlament", {"weto": "1/2", "premier": "sejm", "rozwiazanie": "sam_sejm", "budzet": "kazdy"}, "kierunki",
+            "Sejm sam wybiera premiera i tylko sam może się rozwiązać. Weto odrzuca bezwzględna większość. Posłowie mogą zgłosić budżet."),
+           ("rzad", "Silniejszy rząd (model kanclerski)", {"weto": "brak", "egzekutywa": "rzad", "rozwiazanie": "na_wniosek"}, "kierunki",
+            "Prezydent bez weta. Rozwiązanie Sejmu tylko na wniosek premiera. Konstruktywne wotum nieufności zostaje. Te same ustawienia ma szkic P24."),
+           ("FR", "Jak Francja", {"weto": "1/2", "premier": "prezydent", "konstytucja": "3/5"}, "kraje",
+            "Przybliżenie. Prezydent rozwiązuje Zgromadzenie Narodowe po konsultacjach, bez dalszych warunków (art. 12). Premier nie potrzebuje wotum zaufania, a wotum nieufności nie jest konstruktywne (art. 8, 49). Część aktów prezydenta nie wymaga kontrasygnaty (art. 19). Radę Konstytucyjną powołują prezydent i przewodniczący izb (art. 56). W radzie sądownictwa sędziowie i prokuratorzy nie mają większości (art. 65). Symulator nie ma takich opcji."),
+           ("DE", "Jak Niemcy", {"weto": "brak", "egzekutywa": "rzad", "rozwiazanie": "na_wniosek", "tk": "2/3"}, "kraje",
+            "Przybliżenie. Część ustaw wymaga zgody Bundesratu, część nie (art. 77, 78). Symulator przyjmuje sprzeciw do odrzucenia. Połowę sędziów Trybunału wybiera Bundesrat (art. 94), a próg 2/3 wynika z ustawy o Trybunale. Prezydent może też rozwiązać Bundestag, gdy kanclerz nie ma większości (art. 63 ust. 4). Sędziów sądów federalnych wybiera minister z komisją ministrów krajów i posłów (art. 95). Symulator nie ma takiej opcji dla KRS."),
+           ("IT", "Jak Włochy", {"weto": "1/2", "senat": "bezwzgledne", "premier": "prezydent", "tk": "trzy", "krs": "sedziowie", "lud": "tak"}, "kraje",
+            "Przybliżenie. Rząd potrzebuje zaufania obu izb (art. 94). Prezydent rozwiązuje izby po konsultacji z ich przewodniczącymi (art. 88), czyli w szerszym zakresie niż w Polsce. Referendum obywatelskie może tylko uchylić ustawę (art. 75). Zmiana konstytucji wymaga bezwzględnej większości obu izb i czasem referendum (art. 138), więc jest łatwiejsza niż w opcjach symulatora."),
+           ("P04", "P04: ochrona sądów przed przejęciem", {"tk": "2/3", "krs": "sedziowie"}, "ai", "Szkic AI, nie rekomendacja."),
+           ("P20", "P20: obywatelskie referendum ustaw", {"lud": "tak"}, "ai", "Szkic AI, nie rekomendacja.")]
 
 JS = r"""
-const SHORT=__SHORT__, DEC=__DEC__, ORDER=['L1','L2','G','HS','P','CC','J'], COL=__COL__, KNOBS=__KNOBS__, PRESETS=__PRESETS__;
+const SHORT=__SHORT__, DEC=__DEC__, ORDER=['L1','L2','G','HS','P','CC','J'], COL=__COL__, KNOBS=__KNOBS__, PRESETS=__PRESETS__, GROUPS=__GROUPS__;
 const NAMES={L1:'Sejm',L2:'Senat',G:'Rada Ministrów',HS:'Prezydent',P:'Naród',CC:'TK',J:'Sądy'};
 // ---- Shapley-Shubik with oceanic chambers (same mathematics as model.py) ----
 const comb=(n,k)=>{let r=1;for(let i=1;i<=k;i++)r=r*(n-k+i)/i;return r;};
@@ -92,7 +105,8 @@ const stack=s=>'<div class="stack">'+ORDER.filter(o=>s[o]>0.0005).map(o=>'<i sty
 const blk=x=>x==null?'–':x===0?'Sejm nie blokuje':'ponad '+pct(x).replace(',0%','%');
 const def={};KNOBS.forEach(([k,,opts])=>def[k]=opts[0][0]);const base=analyse(def);
 const form=document.getElementById('knobs'),out=document.getElementById('sim-out');
-form.innerHTML='<div class="presets">'+PRESETS.map(([id,l])=>'<button type="button" class="button preset" data-p="'+id+'">'+esc(l)+'</button>').join('')+'</div>'+
+form.innerHTML='<div class="presets">'+GROUPS.map(([g,gl])=>'<div class="pgroup"><span>'+esc(gl)+'</span>'+PRESETS.filter(p=>p[3]===g).map(([id,l])=>'<button type="button" class="button preset" data-p="'+id+'">'+esc(l)+'</button>').join('')+'</div>').join('')+
+ '<p class="pnote" id="pnote">Zestawy pokazują mechanizm, nie stanowisko. Każdy kierunek ma koszty i ryzyka. Kliknij zestaw, aby zobaczyć, co zmienia.</p></div>'+
  KNOBS.map(([k,l,opts])=>'<label class="knob"><span>'+esc(l)+'</span><select name="'+k+'">'+opts.map(([v,t],i)=>'<option value="'+v+'">'+esc(t)+'</option>').join('')+'</select></label>').join('');
 const read=()=>{const k={};KNOBS.forEach(([n])=>k[n]=form.elements[n].value);return k;};
 // only the switches that differ from the current Constitution go into the address, e.g. #tk=2/3&krs=sedziowie
@@ -108,7 +122,7 @@ function render(){save();const k=read(),a=analyse(k);const changed=KNOBS.filter(
   a.cap.map((r,i)=>'<tr'+(r[1]!==base.cap[i][1]?' class="pl"':'')+'><td>'+esc(r[0])+'</td><td>'+esc(r[2])+'</td><td class="src">'+esc(base.cap[i][2])+'</td></tr>').join('')+'</tbody></table>';
  out.innerHTML=h;}
 form.addEventListener('change',render);
-form.addEventListener('click',e=>{const b=e.target.closest('button.preset');if(!b)return;const p=PRESETS.find(x=>x[0]===b.dataset.p);KNOBS.forEach(([n,,o])=>form.elements[n].value=(p[2][n]||o[0][0]));render();});
+form.addEventListener('click',e=>{const b=e.target.closest('button.preset');if(!b)return;const p=PRESETS.find(x=>x[0]===b.dataset.p);KNOBS.forEach(([n,,o])=>form.elements[n].value=(p[2][n]||o[0][0]));document.getElementById('pnote').textContent=(p[4]?p[1]+': '+p[4]+' ':'')+'Zestawy pokazują mechanizm, nie stanowisko.';render();});
 render();}
 """
 
@@ -116,17 +130,18 @@ render();}
 def js(meta, colors) -> str:
     return (JS.replace("__SHORT__", json.dumps(meta["short"], ensure_ascii=False)).replace("__DEC__", json.dumps(meta["decisions"], ensure_ascii=False))
             .replace("__COL__", json.dumps(colors)).replace("__KNOBS__", json.dumps(KNOBS, ensure_ascii=False))
-            .replace("__PRESETS__", json.dumps(PRESETS, ensure_ascii=False)))
+            .replace("__PRESETS__", json.dumps(PRESETS, ensure_ascii=False)).replace("__GROUPS__", json.dumps(PRESET_GROUPS, ensure_ascii=False)))
 
 
 def body(meta, colors) -> str:
     return f'''<p class="crumbs"><a href="index.html">Władza</a> / Symulator</p><h1>Symulator reform: co zmieni jedna reguła?</h1>
-<p class="sub">Zmień zasadę Konstytucji RP i zobacz, jak przesuwa się siła Sejmu, Senatu, Prezydenta i rządu w 11 decyzjach, kto zyskuje weto i jaka mniejszość wystarczy do blokady. Na dole: kto mógłby sam obsadzić Trybunał, KRS, RPO i NBP. Gotowe zestawy odpowiadają propozycjom z widoku <a href="../polska/index.html">Dla Polski</a>.</p>
+<p class="sub">Zmień zasadę Konstytucji RP i zobacz, jak przesuwa się siła Sejmu, Senatu, Prezydenta i rządu w 11 decyzjach, kto zyskuje weto i jaka mniejszość wystarczy do blokady. Na dole: kto mógłby sam obsadzić Trybunał, KRS, RPO i NBP. Gotowe zestawy pokazują trzy kierunki ustrojowe, przybliżenia trzech ustrojów europejskich i dwa przykłady z widoku <a href="../polska/index.html">Dla Polski</a>. Zestawy pokazują mechanizm, nie stanowisko.</p>
 <form class="box knobs" id="knobs" onsubmit="return false"></form>
 <div class="box" id="sim-out"></div>
 <div class="box"><h3>Jak to liczymy</h3><ul class="flags" style="color:inherit;font-size:14px">
 <li>Ten sam model co na stronie <a href="index.html">Władza</a>: indeks Shapleya-Shubika z izbami jako dużymi grupami posłów. Ustawienie „obecnie” daje dokładnie wyniki dla Polski z tej strony.</li>
 <li>Model zna tylko reguły: kto musi się zgodzić i jaką większością. Nie zna partii ani praktyki. Obywatelskie referendum liczymy tak, jakby każda ustawa mogła trafić pod głosowanie, więc to górna granica.</li>
+<li>Zestawy „jak w innym kraju” przenoszą tylko te reguły, które mają odpowiednik w przełącznikach. Reszta zostaje jak w Polsce. To przybliżenie, nie model tamtego ustroju.</li>
 <li>„Kto przejmie instytucje”: najsłabszy obóz polityczny (większość w Sejmie, z Prezydentem lub bez, 3/5, 2/3), który sam wybiera wszystkich członków. Senat pomijamy (np. zgoda Senatu na wybór RPO).</li>
 </ul></div>
 <script>{js(meta, colors)}</script>'''
@@ -135,4 +150,4 @@ def body(meta, colors) -> str:
 SIM_CSS = """.knobs{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px 16px}
 .knob{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--muted)}.knob span{font-weight:600;color:var(--ink)}
 .knob select{font:inherit;padding:6px 8px;width:100%}
-.presets{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}.presets .button{font-size:13px;padding:6px 10px;cursor:pointer}"""
+.presets{grid-column:1/-1;display:flex;flex-direction:column;gap:8px}.pgroup{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.pgroup>span{font-size:12px;font-weight:600;color:var(--muted);min-width:220px}.presets .button{font-size:13px;padding:6px 10px;cursor:pointer}.pnote{margin:4px 0 0;font-size:13px;color:var(--muted)}"""
