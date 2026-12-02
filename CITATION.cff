@@ -1,12 +1,12 @@
 cff-version: 1.2.0
-message: "Jeśli korzystasz z tych danych lub analiz, zacytuj repozytorium oraz Comparative Constitutions Project."
+message: "Projekt rozwija Fundacja NEOTOPIA. Jeśli korzystasz z tych danych lub analiz, zacytuj repozytorium oraz Comparative Constitutions Project."
 title: "Konstytucje świata: warsztat do myślenia o lepszej konstytucji"
 authors:
   - family-names: Kusmierek
     given-names: Max
 repository-code: "https://github.com/maxqmaxx/konstytucja"
 license: CC-BY-4.0
-date-released: "2026-12-01"
+date-released: "2026-12-02"
 keywords: [konstytucja, Polska, prawo konstytucyjne, comparative constitutional law, Comparative Constitutions Project]
 references:
   - type: data

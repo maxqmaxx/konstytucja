@@ -32,6 +32,17 @@ CURRENT = {"mapa": "mapa", "rp": "rp", "problemy": "problemy", "tematy": "tematy
            "panstwa": "panstwa", "polska": "polska", "wizualizacje": "wizualizacje", "ATLAS.html": "atlas"}
 SITE = "https://maxqmaxx.github.io/konstytucja/"
 SITE_NAME = "Konstytucje świata"
+REPO = "https://github.com/maxqmaxx/konstytucja"
+LEGACY_FOOT = ('<footer class="wrap"><span>Konstytucje świata · katalog państw</span>'
+               '<span>Status opisuje wydanie źródłowe, nie ocenę prawną obecnego obowiązywania.</span></footer>')
+FOOT_RE = re.compile(r"<!--sitefoot-->.*?<!--/sitefoot-->", re.S)
+SITE_FOOT = ('<!--sitefoot--><footer class="site-foot" aria-label="O serwisie"><div class="sf-in">'
+             '<div class="sf-who"><b>Konstytucje świata</b>Rozwijane przez <a href="https://neotopia.pl/">Fundację NEOTOPIA</a>.<br>Autor narzędzia: Max Kuśmierek.</div>'
+             '<p class="sf-note">Fundacja nie zajmuje stanowiska w sprawie zmian Konstytucji. Serwis pokazuje rozwiązania, ich częstość i skutki. '
+             'Propozycje dla Polski są szkicem modelu AI do dyskusji.</p>'
+             f'<div class="sf-links"><a href="{REPO}">Kod i dane na GitHubie</a>'
+             f'<a class="report" data-where="Serwis: błąd albo brakujący temat" href="{REPO}/issues/new">Zgłoś błąd albo brakujący temat</a>'
+             '<span class="sf-lic">Kod: MIT. Treści: CC BY 4.0.</span></div></div></footer><!--/sitefoot-->')
 DEFAULT_DESC = "Dane i narzędzia do myślenia o lepszej polskiej konstytucji: 188 konstytucji świata, 331 rozwiązań, Konstytucja RP na tle świata."
 ATLAS_DESC = "130 nietypowych zapisów konstytucyjnych z całego świata: oryginalne, ważne i niebezpieczne rozwiązania, z parafrazą, znaczeniem i źródłem."
 # section (first path component or file) -> share image in theme/og/
@@ -198,6 +209,14 @@ def theme_css(colours):
             ".teczka-add{background:var(--c-ffffff,#fff)!important;color:var(--c-006858,#006858)!important;border-color:var(--c-9fb7ac,#9fb7ac)!important}\n"
             ".report{font:500 12px system-ui,sans-serif;color:var(--muted,#5a666d);margin-left:10px;white-space:nowrap;text-decoration:underline dotted}"
             ".report:hover{color:var(--c-984926,#984926)}\n"
+            # site footer: dark band like the navigation, same in both themes
+            ".site-foot{background:#142d3b;color:#dbe5e8;margin-top:48px;padding:28px max(24px,calc((100vw - 1180px)/2)) 32px;font:14px/1.55 system-ui,sans-serif;clear:both}"
+            ".site-foot .sf-in{display:grid;grid-template-columns:1fr 1.6fr 1fr;gap:18px 36px;align-items:start}"
+            ".site-foot b{display:block;font:600 17px/1.3 Georgia,serif;color:#fff;margin-bottom:6px}.site-foot a{color:#e4eddf;text-decoration:underline;text-underline-offset:2px}"
+            ".site-foot a:hover{color:#fff}.site-foot .sf-note{margin:0;border-left:3px solid #a8d1ba;padding-left:14px;color:#dbe5e8}"
+            ".site-foot .sf-links{display:flex;flex-direction:column;gap:8px}.site-foot .report{margin:0;font:inherit;color:#e4eddf;white-space:normal;text-decoration:underline}"
+            ".site-foot .sf-lic{color:#b7c9d2;font-size:13px}@media (max-width:800px){.site-foot .sf-in{grid-template-columns:1fr}}"
+            "@media print{.site-foot{background:none;color:#000;padding:12px 0}.site-foot *{color:#000!important}.site-foot .sf-links{display:none}}\n"
             # readability: no text below 12px; form fields at 16px on phones (iOS zooms into smaller ones)
             "small{font-size:max(12px,.8em)}code{font-size:max(12px,.9em)}.tag,a.tag,span.tag,.chip span,.eyebrow,.bar-row small,.bar-row span,.bar-row b,"
             ".references a,.provenance code,label,select,option{font-size:max(12px,1em)}.tag,a.tag,span.tag{font-size:12px}select,option{font-size:13px}\n"
@@ -262,6 +281,11 @@ def main(root: Path) -> int:
         if 'class="site-nav"' not in html and "masthead" not in html:
             html = re.sub(r"(<header[^>]*>)", lambda m: m.group(1) + site_nav(p.relative_to(root).as_posix(), top), html, count=1)
         html = head_meta(html, p.relative_to(root).as_posix(), up)
+        html = FOOT_RE.sub("", html)
+        if not p.relative_to(root).as_posix().startswith("panstwa/"):  # catalogue footer only on catalogue pages
+            html = html.replace(LEGACY_FOOT, "")
+        i = html.rfind("</body>")
+        html = html[:i] + SITE_FOOT + html[i:] if i >= 0 else html + SITE_FOOT
         if "theme/theme.css" not in html:
             html = html.replace("</head>", f'<link rel="stylesheet" href="{up}/theme.css"><script src="{up}/theme.js"></script></head>', 1)
         p.write_text(html, encoding="utf-8")

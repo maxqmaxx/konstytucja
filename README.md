@@ -13,6 +13,8 @@ Repozytorium dla osób, które chcą rozmawiać o przyszłej polskiej konstytucj
 - **kod**, którym każdy może odtworzyć i rozwinąć całość.
 
 > To materiał do debaty, nie projekt ustawy ani opinia prawna. Liczby mówią, co zapisano w konstytucjach, a nie czy to działa.
+>
+> Projekt rozwija [Fundacja NEOTOPIA](https://neotopia.pl/). Autor narzędzia: Max Kuśmierek. Fundacja nie zajmuje stanowiska w sprawie zmian Konstytucji. Serwis pokazuje rozwiązania, ich częstość i skutki.
 
 ## Serwis: wszystko do wyklikania w przeglądarce
 
@@ -86,11 +88,12 @@ Zgłaszaj błędy w danych, proponuj nowe przykłady i lepsze sformułowania, do
 
 ## Licencje i cytowanie
 
+- Projekt rozwija Fundacja NEOTOPIA. Autor narzędzia: Max Kuśmierek.
 - Kod: [MIT](LICENSE).
 - Własne opracowania (przykłady, analizy, propozycje, atlas, słowniki, streszczenia, oznaczenia, statystyki): [CC BY 4.0](LICENSE-TRESCI.md).
 - Kodowanie tematów: Comparative Constitutions Project (Elkins, Ginsburg, Melton), za pośrednictwem [Constitute](https://www.constituteproject.org/). Teksty konstytucji innych państw nie są tu publikowane; linkujemy do źródeł ([dlaczego](docs/czego-nie-ma.md)).
 - Tekst Konstytucji RP nie jest przedmiotem prawa autorskiego (art. 4 pkt 1 ustawy o prawie autorskim i prawach pokrewnych).
 
-Jak cytować: [CITATION.cff](CITATION.cff). Stan danych: 2026-12-01.
+Jak cytować: [CITATION.cff](CITATION.cff). Stan danych: 2026-12-02.
 
 *English summary: [README.en.md](README.en.md).*
